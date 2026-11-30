@@ -82,7 +82,7 @@
     {
       "id": "batch-0002",
       "trigger": "chạy 5 bài",
-      "status": "in_progress",
+      "status": "complete",
       "note": "Substantive revisions of already-public lessons; not learner completion records.",
       "lessons": [
         {
@@ -132,6 +132,18 @@
           "summary": "Add delayed-cost and threshold exercises with separate configuration and delivery evidence.",
           "commitSubject": "docs(lesson-02-4): add budget delay and alert response exercises",
           "recordedAt": "2026-11-30T16:50:34+07:00"
+        },
+        {
+          "id": "02-5",
+          "title": "CLI và kiểm tra identity",
+          "kind": "revision",
+          "contentPath": "content/day-02/5.md",
+          "artifacts": [
+            "labs/account-safety/02-5-identity-cases.json"
+          ],
+          "summary": "Add six synthetic identity cases and distinguish profile Region, principal verification, and deployment permissions.",
+          "commitSubject": "docs(lesson-02-5): add identity cases and region verification limits",
+          "recordedAt": "2026-11-30T16:50:37+07:00"
         }
       ]
     }

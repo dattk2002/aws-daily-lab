@@ -1,0 +1,67 @@
+{
+  "purpose": "Offline reasoning only; synthetic identities, no credentials or AWS execution.",
+  "expectedAccount": "123456789012",
+  "expectedRole": "LabRole",
+  "deploymentPermission": "unverified",
+  "cases": [
+    {
+      "id": "correct-session",
+      "response": {
+        "UserId": "EXAMPLE:study-session",
+        "Account": "123456789012",
+        "Arn": "arn:aws:sts::123456789012:assumed-role/LabRole/study-session"
+      },
+      "expectedDecision": "identity-matches",
+      "reason": "Account and role match; deployment permissions remain unverified."
+    },
+    {
+      "id": "wrong-account",
+      "response": {
+        "UserId": "EXAMPLE:study-session",
+        "Account": "111122223333",
+        "Arn": "arn:aws:sts::111122223333:assumed-role/LabRole/study-session"
+      },
+      "expectedDecision": "stop-wrong-account",
+      "reason": "A familiar role name does not make a different account the lab account."
+    },
+    {
+      "id": "root",
+      "response": {
+        "UserId": "123456789012",
+        "Account": "123456789012",
+        "Arn": "arn:aws:iam::123456789012:root"
+      },
+      "expectedDecision": "stop-root",
+      "reason": "Use the working identity prepared for the lab instead of root."
+    },
+    {
+      "id": "wrong-role",
+      "response": {
+        "UserId": "EXAMPLE:study-session",
+        "Account": "123456789012",
+        "Arn": "arn:aws:sts::123456789012:assumed-role/ProductionAdmin/study-session"
+      },
+      "expectedDecision": "stop-wrong-role",
+      "reason": "Correct account alone is insufficient; the expected role is LabRole."
+    },
+    {
+      "id": "missing-arn",
+      "response": {
+        "UserId": "EXAMPLE:study-session",
+        "Account": "123456789012"
+      },
+      "expectedDecision": "insufficient-evidence",
+      "reason": "An incomplete copied response does not establish the principal."
+    },
+    {
+      "id": "another-session",
+      "response": {
+        "UserId": "EXAMPLE:renewed-session",
+        "Account": "123456789012",
+        "Arn": "arn:aws:sts::123456789012:assumed-role/LabRole/renewed-session"
+      },
+      "expectedDecision": "identity-matches",
+      "reason": "Session names can change while the account and expected role still match."
+    }
+  ]
+}
