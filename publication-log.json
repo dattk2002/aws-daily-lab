@@ -96,6 +96,18 @@
           "summary": "Add MFA recovery reasoning, independent failure analysis, and a private verification worksheet.",
           "commitSubject": "docs(lesson-02-1): add MFA recovery drill and evidence worksheet",
           "recordedAt": "2026-11-30T16:50:21+07:00"
+        },
+        {
+          "id": "02-2",
+          "title": "Quyền làm việc và credentials tạm",
+          "kind": "revision",
+          "contentPath": "content/day-02/2.md",
+          "artifacts": [
+            "labs/account-safety/02-2-permission-cases.md"
+          ],
+          "summary": "Add five permission scenarios distinguishing role trust, API authorization, and expired sessions.",
+          "commitSubject": "docs(lesson-02-2): add role trust and permission reasoning cases",
+          "recordedAt": "2026-11-30T16:50:28+07:00"
         }
       ]
     }
