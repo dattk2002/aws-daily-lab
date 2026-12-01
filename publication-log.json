@@ -146,6 +146,26 @@
           "recordedAt": "2026-11-30T16:50:37+07:00"
         }
       ]
+    },
+    {
+      "id": "batch-0003",
+      "trigger": "chạy 5 bài cho hôm nay đi",
+      "status": "in_progress",
+      "note": "Substantive revisions of already-public lessons; not learner completion records.",
+      "lessons": [
+        {
+          "id": "03-1",
+          "title": "Chuẩn bị Node.js và PostgreSQL local",
+          "kind": "revision",
+          "contentPath": "content/day-03/1.md",
+          "artifacts": [
+            "labs/local-workflow/03-1-readiness.md"
+          ],
+          "summary": "Clarify package-specific Node requirements and separate container, PostgreSQL, query, and host-path readiness evidence.",
+          "commitSubject": "docs(lesson-03-1): clarify runtime requirements and database readiness",
+          "recordedAt": "2026-12-01T20:36:05+07:00"
+        }
+      ]
     }
   ]
 }
