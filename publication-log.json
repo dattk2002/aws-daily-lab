@@ -150,7 +150,7 @@
     {
       "id": "batch-0003",
       "trigger": "chạy 5 bài cho hôm nay đi",
-      "status": "in_progress",
+      "status": "complete",
       "note": "Substantive revisions of already-public lessons; not learner completion records.",
       "lessons": [
         {
@@ -200,6 +200,18 @@
           "summary": "Add six HTTP request cases with row-delta expectations, URL normalization, and readiness schema limitations.",
           "commitSubject": "docs(lesson-03-4): add request validation cases and storage checks",
           "recordedAt": "2026-12-01T20:36:15+07:00"
+        },
+        {
+          "id": "03-5",
+          "title": "Redirect, readiness và test",
+          "kind": "revision",
+          "contentPath": "content/day-03/5.md",
+          "artifacts": [
+            "labs/local-workflow/03-5-recovery-evidence.md"
+          ],
+          "summary": "Use a valid missing code for DB lookup evidence and add HEAD, restart, DB outage, recovery, and integration-test evidence.",
+          "commitSubject": "docs(lesson-03-5): distinguish redirect lookup and recovery evidence",
+          "recordedAt": "2026-12-01T20:36:18+07:00"
         }
       ]
     }
