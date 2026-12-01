@@ -1,0 +1,60 @@
+{
+  "purpose": "Manual HTTP contract exercises for the repository demo; local lab only.",
+  "preconditions": "App connected to a dedicated initialized PostgreSQL lab; no concurrent writers when checking row deltas.",
+  "cases": [
+    {
+      "id": "valid-url",
+      "method": "POST",
+      "path": "/shorten",
+      "headers": { "Content-Type": "application/json" },
+      "body": "{\"url\":\"https://example.com\"}",
+      "expectedStatus": 201,
+      "expectedRowDelta": 1,
+      "expectedStoredUrl": "https://example.com/"
+    },
+    {
+      "id": "missing-url",
+      "method": "POST",
+      "path": "/shorten",
+      "headers": { "Content-Type": "application/json" },
+      "body": "{}",
+      "expectedStatus": 400,
+      "expectedRowDelta": 0
+    },
+    {
+      "id": "malformed-json",
+      "method": "POST",
+      "path": "/shorten",
+      "headers": { "Content-Type": "application/json" },
+      "body": "{\"url\":",
+      "expectedStatus": 400,
+      "expectedRowDelta": 0
+    },
+    {
+      "id": "unsupported-scheme",
+      "method": "POST",
+      "path": "/shorten",
+      "headers": { "Content-Type": "application/json" },
+      "body": "{\"url\":\"ftp://example.com/file\"}",
+      "expectedStatus": 400,
+      "expectedRowDelta": 0
+    },
+    {
+      "id": "wrong-content-type",
+      "method": "POST",
+      "path": "/shorten",
+      "headers": { "Content-Type": "text/plain" },
+      "body": "{\"url\":\"https://example.com\"}",
+      "expectedStatus": 415,
+      "expectedRowDelta": 0
+    },
+    {
+      "id": "get-does-not-create",
+      "method": "GET",
+      "path": "/shorten",
+      "headers": {},
+      "expectedStatus": 404,
+      "expectedRowDelta": 0
+    }
+  ]
+}

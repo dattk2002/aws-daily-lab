@@ -188,6 +188,18 @@
           "summary": "Add a temporary-table SQL exercise proving constraints and default timestamps without persisting probe data.",
           "commitSubject": "docs(lesson-03-3): add rollback-only SQL constraint exercise",
           "recordedAt": "2026-12-01T20:36:12+07:00"
+        },
+        {
+          "id": "03-4",
+          "title": "API tạo link đầu tiên",
+          "kind": "revision",
+          "contentPath": "content/day-03/4.md",
+          "artifacts": [
+            "labs/local-workflow/03-4-request-cases.json"
+          ],
+          "summary": "Add six HTTP request cases with row-delta expectations, URL normalization, and readiness schema limitations.",
+          "commitSubject": "docs(lesson-03-4): add request validation cases and storage checks",
+          "recordedAt": "2026-12-01T20:36:15+07:00"
         }
       ]
     }
