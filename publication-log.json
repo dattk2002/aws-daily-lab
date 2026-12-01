@@ -176,6 +176,18 @@
           "summary": "Align commands with native env-file package scripts and add override, origin, namespace, and Git-ignore reasoning cases.",
           "commitSubject": "docs(lesson-03-2): explain native env loading and override precedence",
           "recordedAt": "2026-12-01T20:36:09+07:00"
+        },
+        {
+          "id": "03-3",
+          "title": "Tạo schema và xác minh dữ liệu",
+          "kind": "revision",
+          "contentPath": "content/day-03/3.md",
+          "artifacts": [
+            "labs/local-workflow/03-3-constraint-probe.sql"
+          ],
+          "summary": "Add a temporary-table SQL exercise proving constraints and default timestamps without persisting probe data.",
+          "commitSubject": "docs(lesson-03-3): add rollback-only SQL constraint exercise",
+          "recordedAt": "2026-12-01T20:36:12+07:00"
         }
       ]
     }
