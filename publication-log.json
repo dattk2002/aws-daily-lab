@@ -218,7 +218,7 @@
     {
       "id": "batch-0004",
       "trigger": "chạy 5 bài",
-      "status": "in_progress",
+      "status": "complete",
       "note": "Substantive revisions of already-public lessons; not learner completion records.",
       "lessons": [
         {
@@ -268,6 +268,18 @@
           "summary": "Add seven flow exercises separating new-connection rules, tracked responses, loopback and stateless NACL return traffic.",
           "commitSubject": "docs(lesson-04-4): trace security group and NACL return traffic",
           "recordedAt": "2026-12-02T18:49:53+07:00"
+        },
+        {
+          "id": "04-5",
+          "title": "Lần theo đường đi request",
+          "kind": "revision",
+          "contentPath": "content/day-04/5.md",
+          "artifacts": [
+            "labs/network-design/04-5-diagnostic-cases.md"
+          ],
+          "summary": "Add six diagnostic case files separating observations, hypotheses and proof, including target versus ALB status evidence.",
+          "commitSubject": "docs(lesson-04-5): add evidence-led network diagnosis cases",
+          "recordedAt": "2026-12-02T18:49:57+07:00"
         }
       ]
     }
