@@ -256,6 +256,18 @@
           "summary": "Add six route-selection cases distinguishing effective associations, longest-prefix matches and unverified connectivity.",
           "commitSubject": "docs(lesson-04-3): add effective-route and longest-prefix cases",
           "recordedAt": "2026-12-02T18:49:50+07:00"
+        },
+        {
+          "id": "04-4",
+          "title": "Security Group theo nguồn cần thiết",
+          "kind": "revision",
+          "contentPath": "content/day-04/4.md",
+          "artifacts": [
+            "labs/network-design/04-4-security-flows.md"
+          ],
+          "summary": "Add seven flow exercises separating new-connection rules, tracked responses, loopback and stateless NACL return traffic.",
+          "commitSubject": "docs(lesson-04-4): trace security group and NACL return traffic",
+          "recordedAt": "2026-12-02T18:49:53+07:00"
         }
       ]
     }
