@@ -232,6 +232,18 @@
           "summary": "Add six independent CIDR cases covering canonicalization, overlap, containment, AWS subnet sizes and assignable IPv4 capacity.",
           "commitSubject": "docs(lesson-04-1): add CIDR boundary and capacity exercises",
           "recordedAt": "2026-12-02T18:49:43+07:00"
+        },
+        {
+          "id": "04-2",
+          "title": "Subnet và ranh giới AZ",
+          "kind": "revision",
+          "contentPath": "content/day-04/2.md",
+          "artifacts": [
+            "labs/network-design/04-2-az-placement.json"
+          ],
+          "summary": "Add a synthetic two-AZ placement plan, explicit unknown IP capacity and two failure-domain reasoning cases.",
+          "commitSubject": "docs(lesson-04-2): add AZ placement and failure-domain worksheet",
+          "recordedAt": "2026-12-02T18:49:46+07:00"
         }
       ]
     }

@@ -1,0 +1,25 @@
+{
+  "purpose": "Synthetic placement and failure-domain worksheet; no AWS resources provisioned.",
+  "region": "UNVERIFIED_REGION",
+  "verification": "synthetic-unverified",
+  "vpcCidr": "10.42.0.0/16",
+  "subnets": [
+    { "name": "public-a", "cidr": "10.42.1.0/24", "az": "AZ_A", "routeTable": "public-rt", "actualFreeIpv4": null },
+    { "name": "public-b", "cidr": "10.42.2.0/24", "az": "AZ_B", "routeTable": "public-rt", "actualFreeIpv4": null },
+    { "name": "db-a", "cidr": "10.42.11.0/24", "az": "AZ_A", "routeTable": "db-rt", "actualFreeIpv4": null },
+    { "name": "db-b", "cidr": "10.42.12.0/24", "az": "AZ_B", "routeTable": "db-rt", "actualFreeIpv4": null }
+  ],
+  "plannedAlbSubnets": ["public-a", "public-b"],
+  "appPlacements": [{ "name": "app-a", "subnet": "public-a" }],
+  "database": { "assumedMode": "Single-AZ", "primarySubnet": "db-a", "subnetGroup": ["db-a", "db-b"], "actualConfiguration": "unverified" },
+  "failureCases": [
+    { "unavailableAz": "AZ_A", "expectedRemainingApps": [], "expectedPrimaryPlacementRemains": false, "serviceAvailability": "not-proven" },
+    { "unavailableAz": "AZ_B", "expectedRemainingApps": ["app-a"], "expectedPrimaryPlacementRemains": true, "serviceAvailability": "not-proven" }
+  ],
+  "sourcesCheckedAt": "2026-12-02",
+  "sources": [
+    "https://docs.aws.amazon.com/vpc/latest/userguide/configure-subnets.html",
+    "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_VPC.WorkingWithRDSInstanceinaVPC.html",
+    "https://docs.aws.amazon.com/elasticloadbalancing/latest/application/application-load-balancers.html"
+  ]
+}
