@@ -1,0 +1,43 @@
+{
+  "purpose": "Offline IPv4 planning exercise, not an AWS resource definition.",
+  "verification": "synthetic-unverified",
+  "vpcCidr": "10.42.0.0/16",
+  "reservedSubnets": {
+    "public-a": "10.42.1.0/24",
+    "public-b": "10.42.2.0/24",
+    "db-a": "10.42.11.0/24",
+    "db-b": "10.42.12.0/24"
+  },
+  "assumptions": "Each proposal is evaluated independently against reservedSubnets; ordinary AWS IPv4 subnet rules, no BYOIP.",
+  "cases": [
+    {
+      "inputCidr": "10.42.20.0/24",
+      "expected": { "canonicalCidr": "10.42.20.0/24", "insideVpc": true, "overlaps": [], "supportedSize": true, "ordinaryAwsAssignable": 251, "decision": "candidate-needs-environment-check" }
+    },
+    {
+      "inputCidr": "10.42.1.128/25",
+      "expected": { "canonicalCidr": "10.42.1.128/25", "insideVpc": true, "overlaps": ["public-a"], "supportedSize": true, "ordinaryAwsAssignable": 123, "decision": "reject-overlap" }
+    },
+    {
+      "inputCidr": "10.43.1.0/24",
+      "expected": { "canonicalCidr": "10.43.1.0/24", "insideVpc": false, "overlaps": [], "supportedSize": true, "ordinaryAwsAssignable": 251, "decision": "reject-outside-vpc" }
+    },
+    {
+      "inputCidr": "10.42.1.7/24",
+      "expected": { "canonicalCidr": "10.42.1.0/24", "insideVpc": true, "overlaps": ["public-a"], "supportedSize": true, "ordinaryAwsAssignable": 251, "decision": "normalize-then-reject-overlap" }
+    },
+    {
+      "inputCidr": "10.42.30.0/28",
+      "expected": { "canonicalCidr": "10.42.30.0/28", "insideVpc": true, "overlaps": [], "supportedSize": true, "ordinaryAwsAssignable": 11, "decision": "candidate-needs-environment-check" }
+    },
+    {
+      "inputCidr": "10.42.31.0/29",
+      "expected": { "canonicalCidr": "10.42.31.0/29", "insideVpc": true, "overlaps": [], "supportedSize": false, "ordinaryAwsAssignable": null, "decision": "reject-unsupported-size" }
+    }
+  ],
+  "sourcesCheckedAt": "2026-12-02",
+  "sources": [
+    "https://docs.aws.amazon.com/vpc/latest/userguide/vpc-cidr-blocks.html",
+    "https://docs.aws.amazon.com/vpc/latest/userguide/subnet-sizing.html"
+  ]
+}

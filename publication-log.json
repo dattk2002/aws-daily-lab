@@ -214,6 +214,26 @@
           "recordedAt": "2026-12-01T20:36:18+07:00"
         }
       ]
+    },
+    {
+      "id": "batch-0004",
+      "trigger": "chạy 5 bài",
+      "status": "in_progress",
+      "note": "Substantive revisions of already-public lessons; not learner completion records.",
+      "lessons": [
+        {
+          "id": "04-1",
+          "title": "VPC và CIDR",
+          "kind": "revision",
+          "contentPath": "content/day-04/1.md",
+          "artifacts": [
+            "labs/network-design/04-1-cidr-cases.json"
+          ],
+          "summary": "Add six independent CIDR cases covering canonicalization, overlap, containment, AWS subnet sizes and assignable IPv4 capacity.",
+          "commitSubject": "docs(lesson-04-1): add CIDR boundary and capacity exercises",
+          "recordedAt": "2026-12-02T18:49:43+07:00"
+        }
+      ]
     }
   ]
 }
