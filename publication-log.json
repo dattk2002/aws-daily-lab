@@ -244,6 +244,18 @@
           "summary": "Add a synthetic two-AZ placement plan, explicit unknown IP capacity and two failure-domain reasoning cases.",
           "commitSubject": "docs(lesson-04-2): add AZ placement and failure-domain worksheet",
           "recordedAt": "2026-12-02T18:49:46+07:00"
+        },
+        {
+          "id": "04-3",
+          "title": "Route table và Internet Gateway",
+          "kind": "revision",
+          "contentPath": "content/day-04/3.md",
+          "artifacts": [
+            "labs/network-design/04-3-route-cases.json"
+          ],
+          "summary": "Add six route-selection cases distinguishing effective associations, longest-prefix matches and unverified connectivity.",
+          "commitSubject": "docs(lesson-04-3): add effective-route and longest-prefix cases",
+          "recordedAt": "2026-12-02T18:49:50+07:00"
         }
       ]
     }

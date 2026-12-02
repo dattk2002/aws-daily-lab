@@ -1,0 +1,25 @@
+{
+  "purpose": "Offline route selection, not a connectivity simulator or AWS configuration.",
+  "verification": "synthetic-unverified",
+  "mainRouteTable": "db-rt",
+  "tables": {
+    "public-rt": [
+      { "destination": "10.42.0.0/16", "target": "local" },
+      { "destination": "0.0.0.0/0", "target": "igw-design-placeholder" }
+    ],
+    "db-rt": [{ "destination": "10.42.0.0/16", "target": "local" }]
+  },
+  "cases": [
+    { "id": "app-to-db", "sourceSubnet": "public-a", "explicitAssociation": "public-rt", "destination": "10.42.11.20", "expectedTable": "public-rt", "expectedPrefix": "10.42.0.0/16", "expectedTarget": "local", "connectivityVerified": false },
+    { "id": "db-to-app", "sourceSubnet": "db-a", "explicitAssociation": "db-rt", "destination": "10.42.1.10", "expectedTable": "db-rt", "expectedPrefix": "10.42.0.0/16", "expectedTarget": "local", "connectivityVerified": false },
+    { "id": "app-to-external-example", "sourceSubnet": "public-a", "explicitAssociation": "public-rt", "destination": "198.51.100.25", "expectedTable": "public-rt", "expectedPrefix": "0.0.0.0/0", "expectedTarget": "igw-design-placeholder", "connectivityVerified": false },
+    { "id": "private-db-no-default", "sourceSubnet": "db-a", "explicitAssociation": "db-rt", "destination": "198.51.100.25", "expectedTable": "db-rt", "expectedPrefix": null, "expectedTarget": "no-route", "connectivityVerified": false },
+    { "id": "public-name-main-table", "sourceSubnet": "public-b", "explicitAssociation": null, "destination": "198.51.100.25", "expectedTable": "db-rt", "expectedPrefix": null, "expectedTarget": "no-route", "connectivityVerified": false },
+    { "id": "other-private-network", "sourceSubnet": "public-a", "explicitAssociation": "public-rt", "destination": "10.43.1.20", "expectedTable": "public-rt", "expectedPrefix": "0.0.0.0/0", "expectedTarget": "igw-design-placeholder", "connectivityVerified": false }
+  ],
+  "sourcesCheckedAt": "2026-12-02",
+  "sources": [
+    "https://docs.aws.amazon.com/vpc/latest/userguide/subnet-route-tables.html",
+    "https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Internet_Gateway.html"
+  ]
+}
