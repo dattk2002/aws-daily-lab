@@ -312,6 +312,18 @@
           "summary": "Add a post-launch evidence worksheet and EBS lifecycle cases distinguishing encryption, metadata, retention and KMS completion.",
           "commitSubject": "docs(lesson-05-2): add launch evidence and EBS lifecycle worksheet",
           "recordedAt": "2026-12-03T17:24:49+07:00"
+        },
+        {
+          "id": "05-3",
+          "title": "Vào máy bằng SSH hoặc Session Manager",
+          "kind": "revision",
+          "contentPath": "content/day-05/3.md",
+          "artifacts": [
+            "labs/ec2-preflight/05-3-access-diagnosis.md"
+          ],
+          "summary": "Add five SSH/SSM diagnostic cases and distinguish client keys, host fingerprints, caller permissions and managed-node access.",
+          "commitSubject": "docs(lesson-05-3): add SSH host verification and SSM diagnosis",
+          "recordedAt": "2026-12-03T17:26:03+07:00"
         }
       ]
     }
