@@ -282,6 +282,26 @@
           "recordedAt": "2026-12-02T18:49:57+07:00"
         }
       ]
+    },
+    {
+      "id": "batch-0005",
+      "trigger": "chạy 5 bài cho hôm nay đi",
+      "status": "in_progress",
+      "note": "Substantive revisions of already-public lessons; not learner completion records.",
+      "lessons": [
+        {
+          "id": "05-1",
+          "title": "Chọn AMI, kiến trúc và instance có chủ đích",
+          "kind": "revision",
+          "contentPath": "content/day-05/1.md",
+          "artifacts": [
+            "labs/ec2-preflight/05-1-ami-cases.json"
+          ],
+          "summary": "Add six synthetic AMI compatibility cases separating architecture and Region checks from verified launch readiness.",
+          "commitSubject": "docs(lesson-05-1): add AMI compatibility and launch review cases",
+          "recordedAt": "2026-12-03T17:24:45+07:00"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,13 @@
+{
+  "purpose": "Synthetic AMI compatibility exercise; no AWS resources or real SKU availability are represented.",
+  "cases": [
+    { "id": "matching-x86", "amiRegion": "REGION_A", "targetRegion": "REGION_A", "amiArchitecture": "x86_64", "instanceArchitectures": ["x86_64"], "expectedDecision": "candidate-needs-launch-review", "launchVerified": false },
+    { "id": "matching-arm", "amiRegion": "REGION_A", "targetRegion": "REGION_A", "amiArchitecture": "arm64", "instanceArchitectures": ["arm64"], "expectedDecision": "candidate-needs-launch-review", "launchVerified": false },
+    { "id": "arm-image-x86-type", "amiRegion": "REGION_A", "targetRegion": "REGION_A", "amiArchitecture": "arm64", "instanceArchitectures": ["x86_64"], "expectedDecision": "reject-architecture", "launchVerified": false },
+    { "id": "x86-image-arm-type", "amiRegion": "REGION_A", "targetRegion": "REGION_A", "amiArchitecture": "x86_64", "instanceArchitectures": ["arm64"], "expectedDecision": "reject-architecture", "launchVerified": false },
+    { "id": "wrong-region", "amiRegion": "REGION_B", "targetRegion": "REGION_A", "amiArchitecture": "x86_64", "instanceArchitectures": ["x86_64"], "expectedDecision": "reject-region", "launchVerified": false },
+    { "id": "unknown-image-architecture", "amiRegion": "REGION_A", "targetRegion": "REGION_A", "amiArchitecture": null, "instanceArchitectures": ["arm64"], "expectedDecision": "insufficient-evidence", "launchVerified": false }
+  ],
+  "sourcesCheckedAt": "2026-12-03",
+  "sources": ["https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AMIs.html"]
+}
