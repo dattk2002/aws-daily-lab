@@ -300,6 +300,18 @@
           "summary": "Add six synthetic AMI compatibility cases separating architecture and Region checks from verified launch readiness.",
           "commitSubject": "docs(lesson-05-1): add AMI compatibility and launch review cases",
           "recordedAt": "2026-12-03T17:24:45+07:00"
+        },
+        {
+          "id": "05-2",
+          "title": "Tạo EC2 với EBS mã hóa",
+          "kind": "revision",
+          "contentPath": "content/day-05/2.md",
+          "artifacts": [
+            "labs/ec2-preflight/05-2-launch-lifecycle.md"
+          ],
+          "summary": "Add a post-launch evidence worksheet and EBS lifecycle cases distinguishing encryption, metadata, retention and KMS completion.",
+          "commitSubject": "docs(lesson-05-2): add launch evidence and EBS lifecycle worksheet",
+          "recordedAt": "2026-12-03T17:24:49+07:00"
         }
       ]
     }
