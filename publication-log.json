@@ -286,7 +286,7 @@
     {
       "id": "batch-0005",
       "trigger": "chạy 5 bài cho hôm nay đi",
-      "status": "in_progress",
+      "status": "complete",
       "note": "Substantive revisions of already-public lessons; not learner completion records.",
       "lessons": [
         {
@@ -336,6 +336,18 @@
           "summary": "Clarify Node minimum 22.12, add six runtime comparisons and explain executable paths, architecture and DNF update evidence.",
           "commitSubject": "docs(lesson-05-4): verify runtime versions and update boundaries",
           "recordedAt": "2026-12-03T17:26:07+07:00"
+        },
+        {
+          "id": "05-5",
+          "title": "Chứng minh ingress đã được giới hạn",
+          "kind": "revision",
+          "contentPath": "content/day-05/5.md",
+          "artifacts": [
+            "labs/ec2-preflight/05-5-ingress-cases.json"
+          ],
+          "summary": "Add six ingress union cases covering additional groups, all-traffic rules, IPv6 and the limits of negative connection probes.",
+          "commitSubject": "docs(lesson-05-5): add effective ingress and probe evidence cases",
+          "recordedAt": "2026-12-03T17:26:10+07:00"
         }
       ]
     }

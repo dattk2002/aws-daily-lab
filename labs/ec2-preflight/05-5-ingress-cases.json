@@ -1,0 +1,19 @@
+{
+  "purpose": "Offline union of CIDR-based allow rules for new TCP connections. Group names and client addresses are synthetic.",
+  "scope": "Excludes SG references, connection tracking, egress, route, NACL, OS firewall, listener and actual AWS probes.",
+  "groups": {
+    "ssh-home": [{ "protocol": "tcp", "fromPort": 22, "toPort": 22, "source": "203.0.113.10/32" }],
+    "open-all-v4": [{ "protocol": "-1", "fromPort": null, "toPort": null, "source": "0.0.0.0/0" }],
+    "open-ssh-v6": [{ "protocol": "tcp", "fromPort": 22, "toPort": 22, "source": "::/0" }]
+  },
+  "cases": [
+    { "id": "home-ssh", "attachedGroups": ["ssh-home"], "clientIp": "203.0.113.10", "destinationPort": 22, "expectedIngressAllowed": true, "connectivityVerified": false },
+    { "id": "other-source-ssh", "attachedGroups": ["ssh-home"], "clientIp": "198.51.100.20", "destinationPort": 22, "expectedIngressAllowed": false, "connectivityVerified": false },
+    { "id": "additional-group-opens-ssh", "attachedGroups": ["ssh-home", "open-all-v4"], "clientIp": "198.51.100.20", "destinationPort": 22, "expectedIngressAllowed": true, "connectivityVerified": false },
+    { "id": "all-traffic-also-opens-app", "attachedGroups": ["ssh-home", "open-all-v4"], "clientIp": "198.51.100.20", "destinationPort": 3000, "expectedIngressAllowed": true, "connectivityVerified": false },
+    { "id": "ipv4-limit-does-not-restrict-ipv6", "attachedGroups": ["ssh-home", "open-ssh-v6"], "clientIp": "2001:db8::20", "destinationPort": 22, "expectedIngressAllowed": true, "connectivityVerified": false },
+    { "id": "no-db-ingress", "attachedGroups": ["ssh-home"], "clientIp": "203.0.113.10", "destinationPort": 5432, "expectedIngressAllowed": false, "connectivityVerified": false }
+  ],
+  "sourcesCheckedAt": "2026-12-03",
+  "sources": ["https://docs.aws.amazon.com/vpc/latest/userguide/security-group-rules.html"]
+}
