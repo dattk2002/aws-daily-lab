@@ -324,6 +324,18 @@
           "summary": "Add five SSH/SSM diagnostic cases and distinguish client keys, host fingerprints, caller permissions and managed-node access.",
           "commitSubject": "docs(lesson-05-3): add SSH host verification and SSM diagnosis",
           "recordedAt": "2026-12-03T17:26:03+07:00"
+        },
+        {
+          "id": "05-4",
+          "title": "Cập nhật AL2023 và cài Node.js 22",
+          "kind": "revision",
+          "contentPath": "content/day-05/4.md",
+          "artifacts": [
+            "labs/ec2-preflight/05-4-runtime-cases.json"
+          ],
+          "summary": "Clarify Node minimum 22.12, add six runtime comparisons and explain executable paths, architecture and DNF update evidence.",
+          "commitSubject": "docs(lesson-05-4): verify runtime versions and update boundaries",
+          "recordedAt": "2026-12-03T17:26:07+07:00"
         }
       ]
     }

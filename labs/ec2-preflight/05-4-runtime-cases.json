@@ -1,0 +1,20 @@
+{
+  "purpose": "Offline runtime comparisons, not installed package versions or EC2 execution evidence.",
+  "demoMinimumVersion": "22.12.0",
+  "lessonMajor": 22,
+  "cases": [
+    { "id": "minimum-x64", "nodeVersion": "22.12.0", "platform": "linux", "nodeArch": "x64", "unameMachine": "x86_64", "expectedEngineSatisfied": true, "expectedLessonMajor": true, "expectedArchitectureMatches": true },
+    { "id": "minor-too-old", "nodeVersion": "22.9.0", "platform": "linux", "nodeArch": "x64", "unameMachine": "x86_64", "expectedEngineSatisfied": false, "expectedLessonMajor": true, "expectedArchitectureMatches": true },
+    { "id": "major-too-old", "nodeVersion": "20.19.0", "platform": "linux", "nodeArch": "x64", "unameMachine": "x86_64", "expectedEngineSatisfied": false, "expectedLessonMajor": false, "expectedArchitectureMatches": true },
+    { "id": "minimum-arm64", "nodeVersion": "22.12.0", "platform": "linux", "nodeArch": "arm64", "unameMachine": "aarch64", "expectedEngineSatisfied": true, "expectedLessonMajor": true, "expectedArchitectureMatches": true },
+    { "id": "newer-major-review", "nodeVersion": "24.0.0", "platform": "linux", "nodeArch": "x64", "unameMachine": "x86_64", "expectedEngineSatisfied": true, "expectedLessonMajor": false, "expectedArchitectureMatches": true },
+    { "id": "architecture-needs-review", "nodeVersion": "22.12.0", "platform": "linux", "nodeArch": "x64", "unameMachine": "aarch64", "expectedEngineSatisfied": true, "expectedLessonMajor": true, "expectedArchitectureMatches": false }
+  ],
+  "actualInstallationVerified": false,
+  "sourcesCheckedAt": "2026-12-03",
+  "sources": [
+    "https://docs.aws.amazon.com/linux/al2023/ug/nodejs.html",
+    "https://nodejs.org/api/process.html#processarch"
+  ],
+  "minimumSource": "labs/url-shortener/package.json"
+}
