@@ -354,7 +354,7 @@
     {
       "id": "batch-0006",
       "trigger": "chạy 5 bài cho hôm nay",
-      "status": "in_progress",
+      "status": "complete",
       "note": "Substantive revisions of already-public lessons; not learner completion records.",
       "lessons": [
         {
@@ -404,6 +404,18 @@
           "summary": "Add TLS evidence comparisons and explain the demo Node CA configuration versus psql verify-full and server force_ssl.",
           "commitSubject": "docs(lesson-06-4): distinguish client TLS policy and session evidence",
           "recordedAt": "2026-12-04T21:16:04+07:00"
+        },
+        {
+          "id": "06-5",
+          "title": "Tạo user ứng dụng và schema links",
+          "kind": "revision",
+          "contentPath": "content/day-06/5.md",
+          "artifacts": [
+            "labs/rds-verification/06-5-role-schema-audit.md"
+          ],
+          "summary": "Add read-only role and schema audit queries with owner privilege, namespace and idempotent initialization limitations.",
+          "commitSubject": "docs(lesson-06-5): add role privilege and schema audit exercises",
+          "recordedAt": "2026-12-04T21:16:08+07:00"
         }
       ]
     }
