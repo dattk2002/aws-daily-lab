@@ -368,6 +368,18 @@
           "summary": "Add six subnet review cases separating effective route associations, two-AZ topology, spare IP evidence and Single-AZ availability.",
           "commitSubject": "docs(lesson-06-1): add subnet eligibility and private-route review",
           "recordedAt": "2026-12-04T21:15:46+07:00"
+        },
+        {
+          "id": "06-2",
+          "title": "Tạo PostgreSQL private có cấu hình rõ",
+          "kind": "revision",
+          "contentPath": "content/day-06/2.md",
+          "artifacts": [
+            "labs/rds-verification/06-2-instance-evidence.md"
+          ],
+          "summary": "Add instance lifecycle evidence separating current and pending settings, KMS availability, deletion protection and retained backups.",
+          "commitSubject": "docs(lesson-06-2): add RDS configuration and lifecycle evidence",
+          "recordedAt": "2026-12-04T21:15:52+07:00"
         }
       ]
     }
