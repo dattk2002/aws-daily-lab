@@ -350,6 +350,26 @@
           "recordedAt": "2026-12-03T17:26:10+07:00"
         }
       ]
+    },
+    {
+      "id": "batch-0006",
+      "trigger": "chạy 5 bài cho hôm nay",
+      "status": "in_progress",
+      "note": "Substantive revisions of already-public lessons; not learner completion records.",
+      "lessons": [
+        {
+          "id": "06-1",
+          "title": "Chuẩn bị DB subnet group qua hai AZ",
+          "kind": "revision",
+          "contentPath": "content/day-06/1.md",
+          "artifacts": [
+            "labs/rds-verification/06-1-subnet-review.md"
+          ],
+          "summary": "Add six subnet review cases separating effective route associations, two-AZ topology, spare IP evidence and Single-AZ availability.",
+          "commitSubject": "docs(lesson-06-1): add subnet eligibility and private-route review",
+          "recordedAt": "2026-12-04T21:15:46+07:00"
+        }
+      ]
     }
   ]
 }
