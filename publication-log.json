@@ -392,6 +392,18 @@
           "summary": "Add six connection cases covering aggregate SG rules, shared source groups, egress, timeouts and tracked sessions.",
           "commitSubject": "docs(lesson-06-3): trace effective DB access and TCP evidence limits",
           "recordedAt": "2026-12-04T21:15:57+07:00"
+        },
+        {
+          "id": "06-4",
+          "title": "Kết nối PostgreSQL bằng TLS xác minh đầy đủ",
+          "kind": "revision",
+          "contentPath": "content/day-06/4.md",
+          "artifacts": [
+            "labs/rds-verification/06-4-tls-evidence.md"
+          ],
+          "summary": "Add TLS evidence comparisons and explain the demo Node CA configuration versus psql verify-full and server force_ssl.",
+          "commitSubject": "docs(lesson-06-4): distinguish client TLS policy and session evidence",
+          "recordedAt": "2026-12-04T21:16:04+07:00"
         }
       ]
     }
