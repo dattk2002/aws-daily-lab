@@ -380,6 +380,18 @@
           "summary": "Add instance lifecycle evidence separating current and pending settings, KMS availability, deletion protection and retained backups.",
           "commitSubject": "docs(lesson-06-2): add RDS configuration and lifecycle evidence",
           "recordedAt": "2026-12-04T21:15:52+07:00"
+        },
+        {
+          "id": "06-3",
+          "title": "Chỉ cho Security Group của EC2 vào database",
+          "kind": "revision",
+          "contentPath": "content/day-06/3.md",
+          "artifacts": [
+            "labs/rds-verification/06-3-connection-cases.md"
+          ],
+          "summary": "Add six connection cases covering aggregate SG rules, shared source groups, egress, timeouts and tracked sessions.",
+          "commitSubject": "docs(lesson-06-3): trace effective DB access and TCP evidence limits",
+          "recordedAt": "2026-12-04T21:15:57+07:00"
         }
       ]
     }
