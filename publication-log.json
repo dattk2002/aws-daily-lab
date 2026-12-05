@@ -436,6 +436,18 @@
           "summary": "Add source approval, tracked/untracked review, directory traversal and API runtime evidence.",
           "commitSubject": "docs(lesson-07-1): add source provenance and app-user access exercises",
           "recordedAt": "2026-12-05T13:26:23+07:00"
+        },
+        {
+          "id": "07-2",
+          "title": "Giữ secrets ngoài Git và bật TLS cho app",
+          "kind": "revision",
+          "contentPath": "content/day-07/2.md",
+          "artifacts": [
+            "labs/deployment-evidence/07-2-config-cases.md"
+          ],
+          "summary": "Add six configuration cases, safe existing-file handling, directory access and env precedence checks.",
+          "commitSubject": "docs(lesson-07-2): clarify TLS configuration and secret file access",
+          "recordedAt": "2026-12-05T13:26:23+07:00"
         }
       ]
     }
