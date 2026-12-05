@@ -71,7 +71,7 @@
           "Nginx chắc chắn đã dừng"
         ],
         "answer": 0,
-        "explanation": "Health chỉ liveness; ready kiểm tra DB nên cần điều tra mạng, TLS, credentials hoặc schema."
+        "explanation": "Health chỉ liveness; ready chạy SELECT 1 nên cần điều tra kết nối, TLS hoặc credentials. Ready 200 chưa chứng minh bảng links hay quyền ghi/đọc dùng được."
       }
     },
     {

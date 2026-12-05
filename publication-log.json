@@ -448,6 +448,18 @@
           "summary": "Add six configuration cases, safe existing-file handling, directory access and env precedence checks.",
           "commitSubject": "docs(lesson-07-2): clarify TLS configuration and secret file access",
           "recordedAt": "2026-12-05T13:26:23+07:00"
+        },
+        {
+          "id": "07-3",
+          "title": "Cài dependencies và chạy thử foreground",
+          "kind": "revision",
+          "contentPath": "content/day-07/3.md",
+          "artifacts": [
+            "labs/deployment-evidence/07-3-startup-cases.md"
+          ],
+          "summary": "Add startup diagnosis cases and clarify SELECT 1 readiness, schema initialization and dependency installation limits.",
+          "commitSubject": "docs(lesson-07-3): separate dependency startup and schema evidence",
+          "recordedAt": "2026-12-05T13:26:23+07:00"
         }
       ]
     }
