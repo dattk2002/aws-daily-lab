@@ -460,6 +460,18 @@
           "summary": "Add startup diagnosis cases and clarify SELECT 1 readiness, schema initialization and dependency installation limits.",
           "commitSubject": "docs(lesson-07-3): separate dependency startup and schema evidence",
           "recordedAt": "2026-12-05T13:26:23+07:00"
+        },
+        {
+          "id": "07-4",
+          "title": "Quản lý process và phục hồi sau reboot bằng PM2",
+          "kind": "revision",
+          "contentPath": "content/day-07/4.md",
+          "artifacts": [
+            "labs/deployment-evidence/07-4-reboot-evidence.md"
+          ],
+          "summary": "Use an explicitly verified Node path in the PM2 wrapper and add boot identity, recovery and configuration evidence.",
+          "commitSubject": "docs(lesson-07-4): add reboot evidence and direct Node wrapper",
+          "recordedAt": "2026-12-05T13:26:23+07:00"
         }
       ]
     }
