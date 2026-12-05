@@ -422,7 +422,7 @@
     {
       "id": "batch-0007",
       "trigger": "chạy 5 bài hôm nay đi",
-      "status": "in_progress",
+      "status": "complete",
       "note": "Substantive revisions of already-public lessons; not learner completion records.",
       "lessons": [
         {
@@ -471,6 +471,18 @@
           ],
           "summary": "Use an explicitly verified Node path in the PM2 wrapper and add boot identity, recovery and configuration evidence.",
           "commitSubject": "docs(lesson-07-4): add reboot evidence and direct Node wrapper",
+          "recordedAt": "2026-12-05T13:26:23+07:00"
+        },
+        {
+          "id": "07-5",
+          "title": "Smoke test từ tạo link đến redirect",
+          "kind": "revision",
+          "contentPath": "content/day-07/5.md",
+          "artifacts": [
+            "labs/deployment-evidence/07-5-smoke-evidence.md"
+          ],
+          "summary": "Correct normalized URL and valid missing-code probes; add smoke matrix, restart persistence and uncertain POST reasoning.",
+          "commitSubject": "docs(lesson-07-5): verify redirect routes and restart persistence",
           "recordedAt": "2026-12-05T13:26:23+07:00"
         }
       ]
