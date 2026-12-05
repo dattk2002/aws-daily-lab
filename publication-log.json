@@ -418,6 +418,26 @@
           "recordedAt": "2026-12-04T21:16:08+07:00"
         }
       ]
+    },
+    {
+      "id": "batch-0007",
+      "trigger": "chạy 5 bài hôm nay đi",
+      "status": "in_progress",
+      "note": "Substantive revisions of already-public lessons; not learner completion records.",
+      "lessons": [
+        {
+          "id": "07-1",
+          "title": "Đặt mã nguồn dưới quyền user ứng dụng",
+          "kind": "revision",
+          "contentPath": "content/day-07/1.md",
+          "artifacts": [
+            "labs/deployment-evidence/07-1-source-review.md"
+          ],
+          "summary": "Add source approval, tracked/untracked review, directory traversal and API runtime evidence.",
+          "commitSubject": "docs(lesson-07-1): add source provenance and app-user access exercises",
+          "recordedAt": "2026-12-05T13:26:23+07:00"
+        }
+      ]
     }
   ]
 }
