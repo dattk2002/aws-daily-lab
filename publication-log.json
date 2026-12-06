@@ -504,6 +504,18 @@
           "summary": "Add six layered request cases, three observation points and separate redirect requests.",
           "commitSubject": "docs(lesson-08-1): trace proxy request boundaries and response origins",
           "recordedAt": "2026-12-06T21:24:47+07:00"
+        },
+        {
+          "id": "08-2",
+          "title": "Cấu hình Nginx tới upstream loopback",
+          "kind": "revision",
+          "contentPath": "content/day-08/2.md",
+          "artifacts": [
+            "labs/proxy-evidence/08-2-server-selection.md"
+          ],
+          "summary": "Add Host/default-server cases, on-disk versus running configuration checks and scoped configuration recovery.",
+          "commitSubject": "docs(lesson-08-2): clarify server selection and reload evidence",
+          "recordedAt": "2026-12-06T21:24:47+07:00"
         }
       ]
     }
