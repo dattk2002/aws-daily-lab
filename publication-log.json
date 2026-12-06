@@ -528,6 +528,18 @@
           "summary": "Align timeout examples with the repository and add URI-prefix, forwarded-header and timeout boundary exercises.",
           "commitSubject": "docs(lesson-08-3): add URI header and timeout reasoning cases",
           "recordedAt": "2026-12-06T21:24:47+07:00"
+        },
+        {
+          "id": "08-4",
+          "title": "Đọc access log và error log theo một request",
+          "kind": "revision",
+          "contentPath": "content/day-08/4.md",
+          "artifacts": [
+            "labs/proxy-evidence/08-4-log-cases.md"
+          ],
+          "summary": "Add four synthetic log cases, clarify upstream failure statuses and explain query marker and timing limitations.",
+          "commitSubject": "docs(lesson-08-4): distinguish upstream statuses and query-free logs",
+          "recordedAt": "2026-12-06T21:24:47+07:00"
         }
       ]
     }
