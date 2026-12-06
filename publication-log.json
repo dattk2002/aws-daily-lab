@@ -486,6 +486,26 @@
           "recordedAt": "2026-12-05T13:26:23+07:00"
         }
       ]
+    },
+    {
+      "id": "batch-0008",
+      "trigger": "tiếp tục cho hôm nay",
+      "status": "in_progress",
+      "note": "Substantive revisions of already-public lessons; not learner completion records.",
+      "lessons": [
+        {
+          "id": "08-1",
+          "title": "Reverse proxy đứng ở đâu trong request",
+          "kind": "revision",
+          "contentPath": "content/day-08/1.md",
+          "artifacts": [
+            "labs/proxy-evidence/08-1-request-boundaries.md"
+          ],
+          "summary": "Add six layered request cases, three observation points and separate redirect requests.",
+          "commitSubject": "docs(lesson-08-1): trace proxy request boundaries and response origins",
+          "recordedAt": "2026-12-06T21:24:47+07:00"
+        }
+      ]
     }
   ]
 }
