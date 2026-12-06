@@ -490,7 +490,7 @@
     {
       "id": "batch-0008",
       "trigger": "tiếp tục cho hôm nay",
-      "status": "in_progress",
+      "status": "complete",
       "note": "Substantive revisions of already-public lessons; not learner completion records.",
       "lessons": [
         {
@@ -539,6 +539,18 @@
           ],
           "summary": "Add four synthetic log cases, clarify upstream failure statuses and explain query marker and timing limitations.",
           "commitSubject": "docs(lesson-08-4): distinguish upstream statuses and query-free logs",
+          "recordedAt": "2026-12-06T21:24:47+07:00"
+        },
+        {
+          "id": "08-5",
+          "title": "Tạo một lỗi 502 có kiểm soát rồi phục hồi",
+          "kind": "revision",
+          "contentPath": "content/day-08/5.md",
+          "artifacts": [
+            "labs/proxy-evidence/08-5-recovery-runbook.md"
+          ],
+          "summary": "Add a three-phase recovery worksheet, old-mapping verification and save PM2 only after successful recovery checks.",
+          "commitSubject": "docs(lesson-08-5): add scoped proxy recovery evidence and save gate",
           "recordedAt": "2026-12-06T21:24:47+07:00"
         }
       ]
