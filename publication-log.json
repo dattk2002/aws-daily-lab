@@ -516,6 +516,18 @@
           "summary": "Add Host/default-server cases, on-disk versus running configuration checks and scoped configuration recovery.",
           "commitSubject": "docs(lesson-08-2): clarify server selection and reload evidence",
           "recordedAt": "2026-12-06T21:24:47+07:00"
+        },
+        {
+          "id": "08-3",
+          "title": "Headers và timeout phải phản ánh đúng tuyến mạng",
+          "kind": "revision",
+          "contentPath": "content/day-08/3.md",
+          "artifacts": [
+            "labs/proxy-evidence/08-3-forwarding-cases.md"
+          ],
+          "summary": "Align timeout examples with the repository and add URI-prefix, forwarded-header and timeout boundary exercises.",
+          "commitSubject": "docs(lesson-08-3): add URI header and timeout reasoning cases",
+          "recordedAt": "2026-12-06T21:24:47+07:00"
         }
       ]
     }
