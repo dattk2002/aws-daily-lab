@@ -572,6 +572,18 @@
           "summary": "Add subnet decision cases, effective route-table evidence, target AZ mapping and cross-zone availability limits.",
           "commitSubject": "docs(lesson-09-1): add subnet decisions and target AZ evidence",
           "recordedAt": "2026-12-13T22:35:31+07:00"
+        },
+        {
+          "id": "09-2",
+          "title": "Target group đi qua Nginx",
+          "kind": "revision",
+          "contentPath": "content/day-09/2.md",
+          "artifacts": [
+            "labs/alb-evidence/09-2-target-host-cases.md"
+          ],
+          "summary": "Add private-IP Host probes, default-server reasoning and target state diagnosis by request boundary.",
+          "commitSubject": "docs(lesson-09-2): verify target Host handling and health states",
+          "recordedAt": "2026-12-13T22:35:31+07:00"
         }
       ]
     }
