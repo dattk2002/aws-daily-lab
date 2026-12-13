@@ -596,6 +596,18 @@
           "summary": "Isolate local TLS settings and distinguish readiness, schema failures, curl results and health transition timing.",
           "commitSubject": "docs(lesson-09-3): clarify readiness schema and probe limitations",
           "recordedAt": "2026-12-13T22:35:31+07:00"
+        },
+        {
+          "id": "09-4",
+          "title": "Tạo ALB và HTTP listener",
+          "kind": "revision",
+          "contentPath": "content/day-09/4.md",
+          "artifacts": [
+            "labs/alb-evidence/09-4-listener-smoke.md"
+          ],
+          "summary": "Add a runnable single-POST smoke worksheet, listener rule inspection, redirect evidence and outbound rule review.",
+          "commitSubject": "docs(lesson-09-4): add listener smoke evidence and retry boundaries",
+          "recordedAt": "2026-12-13T22:35:31+07:00"
         }
       ]
     }
