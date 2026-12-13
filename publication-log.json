@@ -554,6 +554,26 @@
           "recordedAt": "2026-12-06T21:24:47+07:00"
         }
       ]
+    },
+    {
+      "id": "batch-0009",
+      "trigger": "chạy 5 bài cho hôm nay",
+      "status": "in_progress",
+      "note": "Substantive revisions of already-public lessons; not learner completion records.",
+      "lessons": [
+        {
+          "id": "09-1",
+          "title": "Hai AZ cho cửa vào ALB",
+          "kind": "revision",
+          "contentPath": "content/day-09/1.md",
+          "artifacts": [
+            "labs/alb-evidence/09-1-subnet-decisions.md"
+          ],
+          "summary": "Add subnet decision cases, effective route-table evidence, target AZ mapping and cross-zone availability limits.",
+          "commitSubject": "docs(lesson-09-1): add subnet decisions and target AZ evidence",
+          "recordedAt": "2026-12-13T22:35:31+07:00"
+        }
+      ]
     }
   ]
 }
