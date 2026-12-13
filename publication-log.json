@@ -558,7 +558,7 @@
     {
       "id": "batch-0009",
       "trigger": "chạy 5 bài cho hôm nay",
-      "status": "in_progress",
+      "status": "complete",
       "note": "Substantive revisions of already-public lessons; not learner completion records.",
       "lessons": [
         {
@@ -608,6 +608,18 @@
           "summary": "Add a runnable single-POST smoke worksheet, listener rule inspection, redirect evidence and outbound rule review.",
           "commitSubject": "docs(lesson-09-4): add listener smoke evidence and retry boundaries",
           "recordedAt": "2026-12-13T22:35:31+07:00"
+        },
+        {
+          "id": "09-5",
+          "title": "Chỉ cho ALB gọi EC2",
+          "kind": "revision",
+          "contentPath": "content/day-09/5.md",
+          "artifacts": [
+            "labs/alb-evidence/09-5-ingress-audit.md"
+          ],
+          "summary": "Include protocol and prefix-list rule data, audit interface permissions and verify fresh direct connections.",
+          "commitSubject": "docs(lesson-09-5): audit effective ingress and connection tracking",
+          "recordedAt": "2026-12-13T22:35:32+07:00"
         }
       ]
     }
