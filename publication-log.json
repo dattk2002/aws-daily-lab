@@ -584,6 +584,18 @@
           "summary": "Add private-IP Host probes, default-server reasoning and target state diagnosis by request boundary.",
           "commitSubject": "docs(lesson-09-2): verify target Host handling and health states",
           "recordedAt": "2026-12-13T22:35:31+07:00"
+        },
+        {
+          "id": "09-3",
+          "title": "Health khác readiness",
+          "kind": "revision",
+          "contentPath": "content/day-09/3.md",
+          "artifacts": [
+            "labs/alb-evidence/09-3-readiness-matrix.md"
+          ],
+          "summary": "Isolate local TLS settings and distinguish readiness, schema failures, curl results and health transition timing.",
+          "commitSubject": "docs(lesson-09-3): clarify readiness schema and probe limitations",
+          "recordedAt": "2026-12-13T22:35:31+07:00"
         }
       ]
     }
