@@ -626,7 +626,7 @@
     {
       "id": "batch-0010",
       "trigger": "chạy 5 bài cho hôm nay",
-      "status": "in_progress",
+      "status": "complete",
       "note": "Substantive revisions of already-public lessons; not learner completion records.",
       "lessons": [
         {
@@ -675,6 +675,18 @@
           ],
           "summary": "Inspect rule priorities before redirect, separate GET upgrade evidence from direct HTTPS POST and preserve rollback evidence.",
           "commitSubject": "docs(lesson-10-4): add HTTPS redirect gates and POST boundaries",
+          "recordedAt": "2026-12-14T20:45:45+07:00"
+        },
+        {
+          "id": "10-5",
+          "title": "Kiểm tra TLS và nhánh chưa có domain",
+          "kind": "revision",
+          "contentPath": "content/day-10/5.md",
+          "artifacts": [
+            "labs/https-evidence/10-5-tls-evidence.md"
+          ],
+          "summary": "Add connect-to probes preserving SNI and a five-case matrix separating curl exit, TLS verification and HTTP readiness.",
+          "commitSubject": "docs(lesson-10-5): add hostname-preserving TLS diagnosis",
           "recordedAt": "2026-12-14T20:45:45+07:00"
         }
       ]
