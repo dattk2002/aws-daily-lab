@@ -664,6 +664,18 @@
           "summary": "Distinguish DNS response statuses, multi-SAN validation and shared renewal tokens in a scoped diagnosis worksheet.",
           "commitSubject": "docs(lesson-10-3): add DNS validation diagnosis worksheet",
           "recordedAt": "2026-12-14T20:45:45+07:00"
+        },
+        {
+          "id": "10-4",
+          "title": "HTTPS listener và redirect đúng đích",
+          "kind": "revision",
+          "contentPath": "content/day-10/4.md",
+          "artifacts": [
+            "labs/https-evidence/10-4-redirect-gates.md"
+          ],
+          "summary": "Inspect rule priorities before redirect, separate GET upgrade evidence from direct HTTPS POST and preserve rollback evidence.",
+          "commitSubject": "docs(lesson-10-4): add HTTPS redirect gates and POST boundaries",
+          "recordedAt": "2026-12-14T20:45:45+07:00"
         }
       ]
     }
