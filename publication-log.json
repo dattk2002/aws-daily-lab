@@ -652,6 +652,18 @@
           "summary": "Add five certificate eligibility cases, explicit non-export configuration and time-limited idempotency guidance.",
           "commitSubject": "docs(lesson-10-2): add certificate selection and export checks",
           "recordedAt": "2026-12-14T20:45:45+07:00"
+        },
+        {
+          "id": "10-3",
+          "title": "DNS validation có bằng chứng",
+          "kind": "revision",
+          "contentPath": "content/day-10/3.md",
+          "artifacts": [
+            "labs/https-evidence/10-3-validation-diagnosis.md"
+          ],
+          "summary": "Distinguish DNS response statuses, multi-SAN validation and shared renewal tokens in a scoped diagnosis worksheet.",
+          "commitSubject": "docs(lesson-10-3): add DNS validation diagnosis worksheet",
+          "recordedAt": "2026-12-14T20:45:45+07:00"
         }
       ]
     }
