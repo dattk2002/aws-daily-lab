@@ -640,6 +640,18 @@
           "summary": "Add authoritative DNS, delegated-zone and negative-cache reasoning with a three-case worksheet.",
           "commitSubject": "docs(lesson-10-1): add DNS authority and delegation evidence",
           "recordedAt": "2026-12-14T20:45:45+07:00"
+        },
+        {
+          "id": "10-2",
+          "title": "Xin ACM certificate trong đúng Region",
+          "kind": "revision",
+          "contentPath": "content/day-10/2.md",
+          "artifacts": [
+            "labs/https-evidence/10-2-certificate-cases.md"
+          ],
+          "summary": "Add five certificate eligibility cases, explicit non-export configuration and time-limited idempotency guidance.",
+          "commitSubject": "docs(lesson-10-2): add certificate selection and export checks",
+          "recordedAt": "2026-12-14T20:45:45+07:00"
         }
       ]
     }
