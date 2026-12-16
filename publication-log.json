@@ -708,6 +708,18 @@
           "summary": "Correct the RDS connection metric name, clarify ALB request/latency scope and add five metric reasoning cases plus a datapoint query.",
           "commitSubject": "docs(lesson-11-1): clarify metric scope and latency evidence",
           "recordedAt": "2026-12-16T14:09:32+07:00"
+        },
+        {
+          "id": "11-2",
+          "title": "Log có cấu trúc tại Nginx",
+          "kind": "revision",
+          "contentPath": "content/day-11/2.md",
+          "artifacts": [
+            "labs/observability-evidence/11-2-log-correlation.md"
+          ],
+          "summary": "Add upstream address and response request ID, a runnable log lookup worksheet, and trace-header and error-log privacy limits.",
+          "commitSubject": "docs(lesson-11-2): correlate proxy responses with structured logs",
+          "recordedAt": "2026-12-16T14:09:32+07:00"
         }
       ]
     }
