@@ -694,7 +694,7 @@
     {
       "id": "batch-0011",
       "trigger": "chạy 5 bài hôm nay đi",
-      "status": "in_progress",
+      "status": "complete",
       "note": "Substantive revisions of already-public lessons; not learner completion records.",
       "lessons": [
         {
@@ -743,6 +743,18 @@
           ],
           "summary": "Inspect existing alarm configuration before update, expand readback fields and add M-of-N, missing-data and deregistration cases.",
           "commitSubject": "docs(lesson-11-4): explain alarm evaluation and coverage gaps",
+          "recordedAt": "2026-12-16T14:09:32+07:00"
+        },
+        {
+          "id": "11-5",
+          "title": "Lần theo một lỗi 502",
+          "kind": "revision",
+          "contentPath": "content/day-11/5.md",
+          "artifacts": [
+            "labs/observability-evidence/11-5-incident-timeline.md"
+          ],
+          "summary": "Require healthy baseline before stopping the lab process and add a three-phase incident timeline with old-mapping recovery evidence.",
+          "commitSubject": "docs(lesson-11-5): add baseline and recovery evidence for 502 drills",
           "recordedAt": "2026-12-16T14:09:32+07:00"
         }
       ]
