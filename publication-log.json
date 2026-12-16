@@ -720,6 +720,18 @@
           "summary": "Add upstream address and response request ID, a runnable log lookup worksheet, and trace-header and error-log privacy limits.",
           "commitSubject": "docs(lesson-11-2): correlate proxy responses with structured logs",
           "recordedAt": "2026-12-16T14:09:32+07:00"
+        },
+        {
+          "id": "11-3",
+          "title": "CloudWatch agent thu log và memory",
+          "kind": "revision",
+          "contentPath": "content/day-11/3.md",
+          "artifacts": [
+            "labs/observability-evidence/11-3-agent-delivery.md"
+          ],
+          "summary": "Add an agent delivery worksheet separating local file, config, log stream and memory evidence, with event-time and retention limits.",
+          "commitSubject": "docs(lesson-11-3): verify independent log and metric delivery",
+          "recordedAt": "2026-12-16T14:09:32+07:00"
         }
       ]
     }
