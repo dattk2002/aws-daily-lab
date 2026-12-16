@@ -690,6 +690,26 @@
           "recordedAt": "2026-12-14T20:45:45+07:00"
         }
       ]
+    },
+    {
+      "id": "batch-0011",
+      "trigger": "chạy 5 bài hôm nay đi",
+      "status": "in_progress",
+      "note": "Substantive revisions of already-public lessons; not learner completion records.",
+      "lessons": [
+        {
+          "id": "11-1",
+          "title": "Chọn metrics trả lời câu hỏi",
+          "kind": "revision",
+          "contentPath": "content/day-11/1.md",
+          "artifacts": [
+            "labs/observability-evidence/11-1-metric-cases.md"
+          ],
+          "summary": "Correct the RDS connection metric name, clarify ALB request/latency scope and add five metric reasoning cases plus a datapoint query.",
+          "commitSubject": "docs(lesson-11-1): clarify metric scope and latency evidence",
+          "recordedAt": "2026-12-16T14:09:32+07:00"
+        }
+      ]
     }
   ]
 }
