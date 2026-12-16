@@ -732,6 +732,18 @@
           "summary": "Add an agent delivery worksheet separating local file, config, log stream and memory evidence, with event-time and retention limits.",
           "commitSubject": "docs(lesson-11-3): verify independent log and metric delivery",
           "recordedAt": "2026-12-16T14:09:32+07:00"
+        },
+        {
+          "id": "11-4",
+          "title": "Alarm có ngưỡng và cách phản ứng",
+          "kind": "revision",
+          "contentPath": "content/day-11/4.md",
+          "artifacts": [
+            "labs/observability-evidence/11-4-alarm-cases.md"
+          ],
+          "summary": "Inspect existing alarm configuration before update, expand readback fields and add M-of-N, missing-data and deregistration cases.",
+          "commitSubject": "docs(lesson-11-4): explain alarm evaluation and coverage gaps",
+          "recordedAt": "2026-12-16T14:09:32+07:00"
         }
       ]
     }
