@@ -788,6 +788,18 @@
           "summary": "Add baseline and recovery gates, target reason readback, uncertain-restore handling and five DB fault reasoning cases.",
           "commitSubject": "docs(lesson-12-2): add DB fault gates and restore verification",
           "recordedAt": "2026-12-17T17:20:17+07:00"
+        },
+        {
+          "id": "12-3",
+          "title": "Reboot và dữ liệu tồn tại",
+          "kind": "revision",
+          "contentPath": "content/day-12/3.md",
+          "artifacts": [
+            "labs/core-acceptance/12-3-reboot-window.md"
+          ],
+          "summary": "Add boot ID comparison, automatic versus manual recovery evidence and finite sampling limits for observed outage windows.",
+          "commitSubject": "docs(lesson-12-3): bound reboot evidence and recovery claims",
+          "recordedAt": "2026-12-17T17:20:17+07:00"
         }
       ]
     }
