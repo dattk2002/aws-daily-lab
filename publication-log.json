@@ -800,6 +800,18 @@
           "summary": "Add boot ID comparison, automatic versus manual recovery evidence and finite sampling limits for observed outage windows.",
           "commitSubject": "docs(lesson-12-3): bound reboot evidence and recovery claims",
           "recordedAt": "2026-12-17T17:20:17+07:00"
+        },
+        {
+          "id": "12-4",
+          "title": "Hồ sơ bằng chứng có giới hạn rõ",
+          "kind": "revision",
+          "contentPath": "content/day-12/4.md",
+          "artifacts": [
+            "labs/core-acceptance/12-4-claim-review.md"
+          ],
+          "summary": "Add a claim review worksheet with explicit result statuses, environment boundaries and redacted evidence review.",
+          "commitSubject": "docs(lesson-12-4): map acceptance claims to scoped evidence",
+          "recordedAt": "2026-12-17T17:20:17+07:00"
         }
       ]
     }
