@@ -762,7 +762,7 @@
     {
       "id": "batch-0012",
       "trigger": "chạy 5 bài hôm nay đi",
-      "status": "in_progress",
+      "status": "complete",
       "note": "Substantive revisions of already-public lessons; not learner completion records.",
       "lessons": [
         {
@@ -811,6 +811,18 @@
           ],
           "summary": "Add a claim review worksheet with explicit result statuses, environment boundaries and redacted evidence review.",
           "commitSubject": "docs(lesson-12-4): map acceptance claims to scoped evidence",
+          "recordedAt": "2026-12-17T17:20:17+07:00"
+        },
+        {
+          "id": "12-5",
+          "title": "Teardown hoặc kế hoạch giữ có hạn",
+          "kind": "revision",
+          "contentPath": "content/day-12/5.md",
+          "artifacts": [
+            "labs/core-acceptance/12-5-resource-ledger.csv"
+          ],
+          "summary": "Add a 19-row resource inventory template, RDS stop limit, exact snapshot readback, cross-Region backup scope and deletion verification limits.",
+          "commitSubject": "docs(lesson-12-5): track retained resources and teardown evidence",
           "recordedAt": "2026-12-17T17:20:17+07:00"
         }
       ]
