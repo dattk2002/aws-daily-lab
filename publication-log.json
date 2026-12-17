@@ -776,6 +776,18 @@
           "summary": "Correct URL normalization and missing-code lookup, separate curl transport from HTTP, and add a public-origin acceptance matrix.",
           "commitSubject": "docs(lesson-12-1): distinguish database lookup and smoke evidence",
           "recordedAt": "2026-12-17T17:20:17+07:00"
+        },
+        {
+          "id": "12-2",
+          "title": "Thử mất kết nối DB có khôi phục",
+          "kind": "revision",
+          "contentPath": "content/day-12/2.md",
+          "artifacts": [
+            "labs/core-acceptance/12-2-db-fault-gates.md"
+          ],
+          "summary": "Add baseline and recovery gates, target reason readback, uncertain-restore handling and five DB fault reasoning cases.",
+          "commitSubject": "docs(lesson-12-2): add DB fault gates and restore verification",
+          "recordedAt": "2026-12-17T17:20:17+07:00"
         }
       ]
     }
