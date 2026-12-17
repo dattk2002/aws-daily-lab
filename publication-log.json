@@ -758,6 +758,26 @@
           "recordedAt": "2026-12-16T14:09:32+07:00"
         }
       ]
+    },
+    {
+      "id": "batch-0012",
+      "trigger": "chạy 5 bài hôm nay đi",
+      "status": "in_progress",
+      "note": "Substantive revisions of already-public lessons; not learner completion records.",
+      "lessons": [
+        {
+          "id": "12-1",
+          "title": "Smoke test toàn đường đi",
+          "kind": "revision",
+          "contentPath": "content/day-12/1.md",
+          "artifacts": [
+            "labs/core-acceptance/12-1-smoke-matrix.md"
+          ],
+          "summary": "Correct URL normalization and missing-code lookup, separate curl transport from HTTP, and add a public-origin acceptance matrix.",
+          "commitSubject": "docs(lesson-12-1): distinguish database lookup and smoke evidence",
+          "recordedAt": "2026-12-17T17:20:17+07:00"
+        }
+      ]
     }
   ]
 }
