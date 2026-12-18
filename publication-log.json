@@ -856,6 +856,18 @@
           "summary": "Use a fresh local directory and success-gated PUT/HEAD/GET/compare sequence; add six key and byte-verification cases.",
           "commitSubject": "docs(lesson-13-2): guard round-trip checks and explain literal keys",
           "recordedAt": "2026-12-18T19:42:42+07:00"
+        },
+        {
+          "id": "13-3",
+          "title": "Instance role thay cho access key",
+          "kind": "revision",
+          "contentPath": "content/day-13/3.md",
+          "artifacts": [
+            "labs/s3-evidence/13-3-role-permission-cases.md"
+          ],
+          "summary": "Add a five-request permission matrix, optional prefix-scoped listing statement and evidence boundaries for runtime identity, other policies and KMS.",
+          "commitSubject": "docs(lesson-13-3): distinguish role identity and effective permissions",
+          "recordedAt": "2026-12-18T19:42:42+07:00"
         }
       ]
     }
