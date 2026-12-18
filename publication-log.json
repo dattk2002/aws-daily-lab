@@ -830,7 +830,7 @@
     {
       "id": "batch-0013",
       "trigger": "chạy 5 bài hôm nay đi",
-      "status": "in_progress",
+      "status": "complete",
       "note": "Substantive revisions of already-public lessons; not learner completion records.",
       "lessons": [
         {
@@ -879,6 +879,18 @@
           ],
           "summary": "Add stage-specific minimal SDK error output and six outcome cases separating successful writes, readback failures and uncertain PUT results.",
           "commitSubject": "docs(lesson-13-4): track SDK stages and partial upload outcomes",
+          "recordedAt": "2026-12-18T19:42:42+07:00"
+        },
+        {
+          "id": "13-5",
+          "title": "Lifecycle có phạm vi và thử quyền âm",
+          "kind": "revision",
+          "contentPath": "content/day-13/5.md",
+          "artifacts": [
+            "labs/s3-evidence/13-5-lifecycle-and-denial.md"
+          ],
+          "summary": "Require lifecycle readback before replacement, distinguish PUT denial from other script failures and add prefix matching plus scoped authorization evidence.",
+          "commitSubject": "docs(lesson-13-5): verify lifecycle scope and negative PUT evidence",
           "recordedAt": "2026-12-18T19:42:42+07:00"
         }
       ]
