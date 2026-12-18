@@ -868,6 +868,18 @@
           "summary": "Add a five-request permission matrix, optional prefix-scoped listing statement and evidence boundaries for runtime identity, other policies and KMS.",
           "commitSubject": "docs(lesson-13-3): distinguish role identity and effective permissions",
           "recordedAt": "2026-12-18T19:42:42+07:00"
+        },
+        {
+          "id": "13-4",
+          "title": "Upload bằng AWS SDK JavaScript v3",
+          "kind": "revision",
+          "contentPath": "content/day-13/4.md",
+          "artifacts": [
+            "labs/s3-evidence/13-4-sdk-outcomes.md"
+          ],
+          "summary": "Add stage-specific minimal SDK error output and six outcome cases separating successful writes, readback failures and uncertain PUT results.",
+          "commitSubject": "docs(lesson-13-4): track SDK stages and partial upload outcomes",
+          "recordedAt": "2026-12-18T19:42:42+07:00"
         }
       ]
     }
