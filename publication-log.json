@@ -844,6 +844,18 @@
           "summary": "Set ownership at creation, read back versioning and add configuration-versus-authorization reasoning with a bucket evidence worksheet.",
           "commitSubject": "docs(lesson-13-1): separate bucket configuration and access evidence",
           "recordedAt": "2026-12-18T19:42:42+07:00"
+        },
+        {
+          "id": "13-2",
+          "title": "Object key là địa chỉ dữ liệu",
+          "kind": "revision",
+          "contentPath": "content/day-13/2.md",
+          "artifacts": [
+            "labs/s3-evidence/13-2-key-and-byte-cases.md"
+          ],
+          "summary": "Use a fresh local directory and success-gated PUT/HEAD/GET/compare sequence; add six key and byte-verification cases.",
+          "commitSubject": "docs(lesson-13-2): guard round-trip checks and explain literal keys",
+          "recordedAt": "2026-12-18T19:42:42+07:00"
         }
       ]
     }
