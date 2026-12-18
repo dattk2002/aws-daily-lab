@@ -826,6 +826,26 @@
           "recordedAt": "2026-12-17T17:20:17+07:00"
         }
       ]
+    },
+    {
+      "id": "batch-0013",
+      "trigger": "chạy 5 bài hôm nay đi",
+      "status": "in_progress",
+      "note": "Substantive revisions of already-public lessons; not learner completion records.",
+      "lessons": [
+        {
+          "id": "13-1",
+          "title": "Bucket riêng tư cho tài sản của lab",
+          "kind": "revision",
+          "contentPath": "content/day-13/1.md",
+          "artifacts": [
+            "labs/s3-evidence/13-1-bucket-boundaries.md"
+          ],
+          "summary": "Set ownership at creation, read back versioning and add configuration-versus-authorization reasoning with a bucket evidence worksheet.",
+          "commitSubject": "docs(lesson-13-1): separate bucket configuration and access evidence",
+          "recordedAt": "2026-12-18T19:42:42+07:00"
+        }
+      ]
     }
   ]
 }
