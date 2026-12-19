@@ -898,7 +898,7 @@
     {
       "id": "batch-0014",
       "trigger": "chạy 5 bài hôm nay đi",
-      "status": "in_progress",
+      "status": "complete",
       "note": "Substantive revisions of already-public lessons; not learner completion records.",
       "lessons": [
         {
@@ -947,6 +947,18 @@
           ],
           "summary": "Gate uploads and downloads on successful checks, record separate archive/checksum outcomes and use a fresh download directory for restore.",
           "commitSubject": "docs(lesson-14-4): verify archive pairs and fresh downloads",
+          "recordedAt": "2026-12-19T10:52:28+07:00"
+        },
+        {
+          "id": "14-5",
+          "title": "Restore thử và chứng minh dữ liệu",
+          "kind": "revision",
+          "contentPath": "content/day-14/5.md",
+          "artifacts": [
+            "labs/backup-evidence/14-5-restore-acceptance.md"
+          ],
+          "summary": "Stop on checksum or restore failures, create a distinct target from template0 and add database, app configuration and old-mapping acceptance evidence.",
+          "commitSubject": "docs(lesson-14-5): isolate restore targets and verify app data source",
           "recordedAt": "2026-12-19T10:52:28+07:00"
         }
       ]
