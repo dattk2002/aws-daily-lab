@@ -980,6 +980,18 @@
           "summary": "Add event, checkout SHA and run-attempt evidence; distinguish PR merge tests, skipped jobs and explicit job dependencies.",
           "commitSubject": "docs(lesson-15-1): scope CI evidence to actual checkout and jobs",
           "recordedAt": "2026-12-19T16:10:28+07:00"
+        },
+        {
+          "id": "15-2",
+          "title": "PostgreSQL service trong CI",
+          "kind": "revision",
+          "contentPath": "content/day-15/2.md",
+          "artifacts": [
+            "labs/ci-evidence/15-2-database-readiness.md"
+          ],
+          "summary": "Require integration DB configuration, target TCP in the health probe and distinguish service health, SQL authentication, schema and non-skipped PostgreSQL tests.",
+          "commitSubject": "docs(lesson-15-2): separate TCP readiness and authenticated SQL",
+          "recordedAt": "2026-12-19T16:10:28+07:00"
         }
       ]
     }
