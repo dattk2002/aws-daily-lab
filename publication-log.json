@@ -912,6 +912,18 @@
           "summary": "Add five recovery-window reasoning cases, distinguish a good PITR point from the latest point and account for the full recovery timeline.",
           "commitSubject": "docs(lesson-14-1): separate recovery goals from observed evidence",
           "recordedAt": "2026-12-19T10:52:28+07:00"
+        },
+        {
+          "id": "14-2",
+          "title": "Snapshot và PITR tạo DB mới",
+          "kind": "revision",
+          "contentPath": "content/day-14/2.md",
+          "artifacts": [
+            "labs/backup-evidence/14-2-restore-gates.md"
+          ],
+          "summary": "Add distinct run-specific target identifiers, preflight gates, uncertain-result inspection and explicit target configuration readback.",
+          "commitSubject": "docs(lesson-14-2): verify restore targets before and after creation",
+          "recordedAt": "2026-12-19T10:52:28+07:00"
         }
       ]
     }
