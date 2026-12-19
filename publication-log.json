@@ -924,6 +924,18 @@
           "summary": "Add distinct run-specific target identifiers, preflight gates, uncertain-result inspection and explicit target configuration readback.",
           "commitSubject": "docs(lesson-14-2): verify restore targets before and after creation",
           "recordedAt": "2026-12-19T10:52:28+07:00"
+        },
+        {
+          "id": "14-3",
+          "title": "Logical dump của PostgreSQL",
+          "kind": "revision",
+          "contentPath": "content/day-14/3.md",
+          "artifacts": [
+            "labs/backup-evidence/14-3-dump-manifest.md"
+          ],
+          "summary": "Use a fresh protected dump directory and success-gated archive checks; add a manifest and clarify consistent dumps versus external baseline queries.",
+          "commitSubject": "docs(lesson-14-3): gate dump artifacts and record baseline context",
+          "recordedAt": "2026-12-19T10:52:28+07:00"
         }
       ]
     }
