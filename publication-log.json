@@ -992,6 +992,18 @@
           "summary": "Require integration DB configuration, target TCP in the health probe and distinguish service health, SQL authentication, schema and non-skipped PostgreSQL tests.",
           "commitSubject": "docs(lesson-15-2): separate TCP readiness and authenticated SQL",
           "recordedAt": "2026-12-19T16:10:28+07:00"
+        },
+        {
+          "id": "15-3",
+          "title": "Test hợp đồng API bằng native Node",
+          "kind": "revision",
+          "contentPath": "content/day-15/3.md",
+          "artifacts": [
+            "labs/ci-evidence/15-3-contract-coverage.md"
+          ],
+          "summary": "Add occupied-port preflight, bounded HTTP/SQL waits, process startup checks, exact code shape and cleanup that still signals the child if pool cleanup fails.",
+          "commitSubject": "docs(lesson-15-3): bound contract tests and preserve process cleanup",
+          "recordedAt": "2026-12-19T16:10:28+07:00"
         }
       ]
     }
