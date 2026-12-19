@@ -966,7 +966,7 @@
     {
       "id": "batch-0015",
       "trigger": "chạy 5 bài hôm nay đi",
-      "status": "in_progress",
+      "status": "complete",
       "note": "Substantive revisions of already-public lessons; not learner completion records.",
       "lessons": [
         {
@@ -1015,6 +1015,18 @@
           ],
           "summary": "Require a clean checkout before source packaging, pin the archive tree to the tested SHA and add artifact, cache and job-dependency evidence cases.",
           "commitSubject": "docs(lesson-15-4): align packaged artifacts with tested commits",
+          "recordedAt": "2026-12-19T16:10:28+07:00"
+        },
+        {
+          "id": "15-5",
+          "title": "Đọc CI đỏ và tạo bằng chứng sửa lỗi",
+          "kind": "revision",
+          "contentPath": "content/day-15/5.md",
+          "artifacts": [
+            "labs/ci-evidence/15-5-failure-triage.md"
+          ],
+          "summary": "Gate local prerequisites on success, avoid duplicate contract test execution and add six failure-triage cases with source SHA and rerun-attempt boundaries.",
+          "commitSubject": "docs(lesson-15-5): distinguish CI failures and rerun evidence",
           "recordedAt": "2026-12-19T16:10:28+07:00"
         }
       ]
