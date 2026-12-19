@@ -936,6 +936,18 @@
           "summary": "Use a fresh protected dump directory and success-gated archive checks; add a manifest and clarify consistent dumps versus external baseline queries.",
           "commitSubject": "docs(lesson-14-3): gate dump artifacts and record baseline context",
           "recordedAt": "2026-12-19T10:52:28+07:00"
+        },
+        {
+          "id": "14-4",
+          "title": "Lưu bản dump riêng trên S3",
+          "kind": "revision",
+          "contentPath": "content/day-14/4.md",
+          "artifacts": [
+            "labs/backup-evidence/14-4-object-pair-evidence.md"
+          ],
+          "summary": "Gate uploads and downloads on successful checks, record separate archive/checksum outcomes and use a fresh download directory for restore.",
+          "commitSubject": "docs(lesson-14-4): verify archive pairs and fresh downloads",
+          "recordedAt": "2026-12-19T10:52:28+07:00"
         }
       ]
     }
