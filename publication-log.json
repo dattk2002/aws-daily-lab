@@ -1072,6 +1072,18 @@
           "summary": "Add metadata-only config evidence, distinguish observed and consumed versions, and review sourced Bash content plus alternate read permissions.",
           "commitSubject": "docs(lesson-16-3): distinguish stored secrets from active runtime config",
           "recordedAt": "2026-12-20T18:10:51+07:00"
+        },
+        {
+          "id": "16-4",
+          "title": "Deploy thủ công có kiểm tra và smoke test",
+          "kind": "revision",
+          "contentPath": "content/day-16/4.md",
+          "artifacts": [
+            "labs/cd-evidence/16-4-command-and-smoke.md"
+          ],
+          "summary": "Pin archives to the tested SHA, probe PostgreSQL TCP and distinguish eventual consistency, failed polls, partial uploads and public smoke acceptance.",
+          "commitSubject": "docs(lesson-16-4): track partial uploads and uncertain SSM execution",
+          "recordedAt": "2026-12-20T18:10:51+07:00"
         }
       ]
     }
