@@ -1060,6 +1060,18 @@
           "summary": "Align the day-7 wrapper, stop unsafe bootstrap repeats, lock before config writes, protect temporary secrets and verify reused release markers.",
           "commitSubject": "docs(lesson-16-2): lock runtime config before installing releases",
           "recordedAt": "2026-12-20T18:10:51+07:00"
+        },
+        {
+          "id": "16-3",
+          "title": "Secrets runtime và SSM document có giới hạn",
+          "kind": "revision",
+          "contentPath": "content/day-16/3.md",
+          "artifacts": [
+            "labs/cd-evidence/16-3-runtime-config.md"
+          ],
+          "summary": "Add metadata-only config evidence, distinguish observed and consumed versions, and review sourced Bash content plus alternate read permissions.",
+          "commitSubject": "docs(lesson-16-3): distinguish stored secrets from active runtime config",
+          "recordedAt": "2026-12-20T18:10:51+07:00"
         }
       ]
     }
