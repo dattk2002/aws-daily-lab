@@ -1048,6 +1048,18 @@
           "summary": "Add offline subject and audience cases, three identity boundaries and limits of STS identity versus effective deploy permissions.",
           "commitSubject": "docs(lesson-16-1): separate OIDC trust from effective deploy authority",
           "recordedAt": "2026-12-20T18:10:51+07:00"
+        },
+        {
+          "id": "16-2",
+          "title": "Chuẩn bị EC2 và bộ cài release qua SSM",
+          "kind": "revision",
+          "contentPath": "content/day-16/2.md",
+          "artifacts": [
+            "labs/cd-evidence/16-2-release-gates.md"
+          ],
+          "summary": "Align the day-7 wrapper, stop unsafe bootstrap repeats, lock before config writes, protect temporary secrets and verify reused release markers.",
+          "commitSubject": "docs(lesson-16-2): lock runtime config before installing releases",
+          "recordedAt": "2026-12-20T18:10:51+07:00"
         }
       ]
     }
