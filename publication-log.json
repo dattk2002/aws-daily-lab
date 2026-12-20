@@ -1034,7 +1034,7 @@
     {
       "id": "batch-0016",
       "trigger": "chạy 5 bài hôm nay đi",
-      "status": "in_progress",
+      "status": "complete",
       "note": "Substantive revisions of already-public lessons; not learner completion records.",
       "lessons": [
         {
@@ -1083,6 +1083,18 @@
           ],
           "summary": "Pin archives to the tested SHA, probe PostgreSQL TCP and distinguish eventual consistency, failed polls, partial uploads and public smoke acceptance.",
           "commitSubject": "docs(lesson-16-4): track partial uploads and uncertain SSM execution",
+          "recordedAt": "2026-12-20T18:10:51+07:00"
+        },
+        {
+          "id": "16-5",
+          "title": "Rollback đúng release và giới hạn dữ liệu",
+          "kind": "revision",
+          "contentPath": "content/day-16/5.md",
+          "artifacts": [
+            "labs/cd-evidence/16-5-rollback-decision.md"
+          ],
+          "summary": "Add a rollback decision ledger with active-command checks, code/schema/data gates and an observed recovery timeline ending at public smoke.",
+          "commitSubject": "docs(lesson-16-5): select rollback by evidence and compatibility",
           "recordedAt": "2026-12-20T18:10:51+07:00"
         }
       ]
