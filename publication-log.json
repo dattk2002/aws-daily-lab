@@ -1030,6 +1030,26 @@
           "recordedAt": "2026-12-19T16:10:28+07:00"
         }
       ]
+    },
+    {
+      "id": "batch-0016",
+      "trigger": "chạy 5 bài hôm nay đi",
+      "status": "in_progress",
+      "note": "Substantive revisions of already-public lessons; not learner completion records.",
+      "lessons": [
+        {
+          "id": "16-1",
+          "title": "OIDC với repo, branch và audience chính xác",
+          "kind": "revision",
+          "contentPath": "content/day-16/1.md",
+          "artifacts": [
+            "labs/cd-evidence/16-1-identity-boundaries.md"
+          ],
+          "summary": "Add offline subject and audience cases, three identity boundaries and limits of STS identity versus effective deploy permissions.",
+          "commitSubject": "docs(lesson-16-1): separate OIDC trust from effective deploy authority",
+          "recordedAt": "2026-12-20T18:10:51+07:00"
+        }
+      ]
     }
   ]
 }
