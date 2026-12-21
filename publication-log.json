@@ -1102,7 +1102,7 @@
     {
       "id": "batch-0017",
       "trigger": "chạy 5 bài hôm nay đi",
-      "status": "in_progress",
+      "status": "complete",
       "note": "Substantive revisions of already-public lessons; not learner completion records.",
       "lessons": [
         {
@@ -1151,6 +1151,18 @@
           ],
           "summary": "Correct ALB probe accounting, explain Sum and per-target metric windows, bound conclusions from sequential traffic and distinguish policy activity from replacement capacity.",
           "commitSubject": "docs(lesson-17-4): explain metric units and scaling activity evidence",
+          "recordedAt": "2026-12-21T07:40:28+07:00"
+        },
+        {
+          "id": "17-5",
+          "title": "Quan sát thay máy và thu hồi capacity",
+          "kind": "revision",
+          "contentPath": "content/day-17/5.md",
+          "artifacts": [
+            "labs/scaling-evidence/17-5-replacement-and-zero.md"
+          ],
+          "summary": "Add replacement-instance data checks, size-writer and protection review, actual EC2/draining evidence and separate warm-pool plus retained-resource accounting.",
+          "commitSubject": "docs(lesson-17-5): verify replacement targets and zero-capacity readback",
           "recordedAt": "2026-12-21T07:40:28+07:00"
         }
       ]
