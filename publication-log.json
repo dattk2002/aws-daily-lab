@@ -1116,6 +1116,18 @@
           "summary": "Correct normalized redirect expectations, use the demo pool limit per process and add cross-target state evidence with database identity boundaries.",
           "commitSubject": "docs(lesson-17-1): verify cross-target state and process pool budgets",
           "recordedAt": "2026-12-21T07:40:28+07:00"
+        },
+        {
+          "id": "17-2",
+          "title": "Launch template và bootstrap có thể lặp lại",
+          "kind": "revision",
+          "contentPath": "content/day-17/2.md",
+          "artifacts": [
+            "labs/scaling-evidence/17-2-template-provenance.md"
+          ],
+          "summary": "Align the runtime engine and wrapper, validate JSON into an atomic private config file, keep secrets out of PM2 startup and require a fresh image builder plus template evidence.",
+          "commitSubject": "docs(lesson-17-2): load boot secrets through a protected runtime file",
+          "recordedAt": "2026-12-21T07:40:28+07:00"
         }
       ]
     }
