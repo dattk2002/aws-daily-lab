@@ -1140,6 +1140,18 @@
           "summary": "Add per-instance membership, template and business-smoke checks; distinguish grace, warmup, legacy targets and ALB fail-open responses.",
           "commitSubject": "docs(lesson-17-3): separate ASG membership from target acceptance",
           "recordedAt": "2026-12-21T07:40:28+07:00"
+        },
+        {
+          "id": "17-4",
+          "title": "Scaling policy và tín hiệu phù hợp",
+          "kind": "revision",
+          "contentPath": "content/day-17/4.md",
+          "artifacts": [
+            "labs/scaling-evidence/17-4-metric-window.md"
+          ],
+          "summary": "Correct ALB probe accounting, explain Sum and per-target metric windows, bound conclusions from sequential traffic and distinguish policy activity from replacement capacity.",
+          "commitSubject": "docs(lesson-17-4): explain metric units and scaling activity evidence",
+          "recordedAt": "2026-12-21T07:40:28+07:00"
         }
       ]
     }
