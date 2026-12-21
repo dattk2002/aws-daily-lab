@@ -1128,6 +1128,18 @@
           "summary": "Align the runtime engine and wrapper, validate JSON into an atomic private config file, keep secrets out of PM2 startup and require a fresh image builder plus template evidence.",
           "commitSubject": "docs(lesson-17-2): load boot secrets through a protected runtime file",
           "recordedAt": "2026-12-21T07:40:28+07:00"
+        },
+        {
+          "id": "17-3",
+          "title": "Tạo Auto Scaling Group sau ALB",
+          "kind": "revision",
+          "contentPath": "content/day-17/3.md",
+          "artifacts": [
+            "labs/scaling-evidence/17-3-target-acceptance.md"
+          ],
+          "summary": "Add per-instance membership, template and business-smoke checks; distinguish grace, warmup, legacy targets and ALB fail-open responses.",
+          "commitSubject": "docs(lesson-17-3): separate ASG membership from target acceptance",
+          "recordedAt": "2026-12-21T07:40:28+07:00"
         }
       ]
     }
