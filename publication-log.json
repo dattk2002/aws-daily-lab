@@ -1166,6 +1166,26 @@
           "recordedAt": "2026-12-21T07:40:28+07:00"
         }
       ]
+    },
+    {
+      "id": "batch-0018",
+      "trigger": "chạy 5 bài cho hôm nay",
+      "status": "in_progress",
+      "note": "Substantive revisions of already-public lessons; not learner completion records.",
+      "lessons": [
+        {
+          "id": "18-1",
+          "title": "Sự kiện, lần gọi và tác vụ nhỏ",
+          "kind": "revision",
+          "contentPath": "content/day-18/1.md",
+          "artifacts": [
+            "labs/lambda-evidence/18-1-delivery-cases.md"
+          ],
+          "summary": "Distinguish business batches, invocation IDs and retry attempts; add four delivery reasoning cases and atomic-write design boundaries.",
+          "commitSubject": "docs(lesson-18-1): distinguish business events and invocation retries",
+          "recordedAt": "2026-12-22T17:20:03+07:00"
+        }
+      ]
     }
   ]
 }
