@@ -1208,6 +1208,18 @@
           "summary": "Add fifteen synthetic handler cases, row/string/count boundary exercises and repeated-call log checks with explicit local-versus-AWS limits.",
           "commitSubject": "docs(lesson-18-3): add handler validation cases and boundary probes",
           "recordedAt": "2026-12-22T17:20:03+07:00"
+        },
+        {
+          "id": "18-4",
+          "title": "Lịch rõ múi giờ và payload",
+          "kind": "revision",
+          "contentPath": "content/day-18/4.md",
+          "artifacts": [
+            "labs/lambda-evidence/18-4-schedule-readback.md"
+          ],
+          "summary": "Add timezone conversion cases, saved schedule readback and full-update field review including target payload, retry, dates and completion action.",
+          "commitSubject": "docs(lesson-18-4): verify schedule timezone and saved target settings",
+          "recordedAt": "2026-12-22T17:20:03+07:00"
         }
       ]
     }
