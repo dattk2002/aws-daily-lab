@@ -1,0 +1,195 @@
+{
+  "scope": "Synthetic local logic cases; not AWS execution evidence.",
+  "cases": [
+    {
+      "name": "happy",
+      "event": {
+        "window": "lab-only",
+        "records": [
+          {
+            "code": "alpha",
+            "count": 2
+          },
+          {
+            "code": "beta",
+            "count": 5
+          },
+          {
+            "code": "alpha",
+            "count": 3
+          }
+        ]
+      },
+      "expected": {
+        "window": "lab-only",
+        "rows": 3,
+        "uniqueCodes": 2,
+        "total": 10
+      }
+    },
+    {
+      "name": "empty",
+      "event": {
+        "window": "empty",
+        "records": []
+      },
+      "expected": {
+        "window": "empty",
+        "rows": 0,
+        "uniqueCodes": 0,
+        "total": 0
+      }
+    },
+    {
+      "name": "count-bounds",
+      "event": {
+        "window": "bounds",
+        "records": [
+          {
+            "code": "a",
+            "count": 0
+          },
+          {
+            "code": "b",
+            "count": 1000000
+          }
+        ]
+      },
+      "expected": {
+        "window": "bounds",
+        "rows": 2,
+        "uniqueCodes": 2,
+        "total": 1000000
+      }
+    },
+    {
+      "name": "negative",
+      "event": {
+        "window": "invalid",
+        "records": [
+          {
+            "code": "a",
+            "count": -1
+          }
+        ]
+      },
+      "error": "ValueError"
+    },
+    {
+      "name": "bool",
+      "event": {
+        "window": "invalid",
+        "records": [
+          {
+            "code": "a",
+            "count": true
+          }
+        ]
+      },
+      "error": "ValueError"
+    },
+    {
+      "name": "fractional",
+      "event": {
+        "window": "invalid",
+        "records": [
+          {
+            "code": "a",
+            "count": 1.5
+          }
+        ]
+      },
+      "error": "ValueError"
+    },
+    {
+      "name": "too-large",
+      "event": {
+        "window": "invalid",
+        "records": [
+          {
+            "code": "a",
+            "count": 1000001
+          }
+        ]
+      },
+      "error": "ValueError"
+    },
+    {
+      "name": "numeric-string",
+      "event": {
+        "window": "invalid",
+        "records": [
+          {
+            "code": "a",
+            "count": "2"
+          }
+        ]
+      },
+      "error": "ValueError"
+    },
+    {
+      "name": "event-array",
+      "event": [],
+      "error": "ValueError"
+    },
+    {
+      "name": "records-missing",
+      "event": {
+        "window": "invalid"
+      },
+      "error": "ValueError"
+    },
+    {
+      "name": "records-not-list",
+      "event": {
+        "window": "invalid",
+        "records": {}
+      },
+      "error": "ValueError"
+    },
+    {
+      "name": "row-null",
+      "event": {
+        "window": "invalid",
+        "records": [
+          null
+        ]
+      },
+      "error": "ValueError"
+    },
+    {
+      "name": "empty-code",
+      "event": {
+        "window": "invalid",
+        "records": [
+          {
+            "code": "",
+            "count": 1
+          }
+        ]
+      },
+      "error": "ValueError"
+    },
+    {
+      "name": "long-window",
+      "event": {
+        "window": "wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+        "records": []
+      },
+      "error": "ValueError"
+    },
+    {
+      "name": "long-code",
+      "event": {
+        "window": "invalid",
+        "records": [
+          {
+            "code": "ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+            "count": 1
+          }
+        ]
+      },
+      "error": "ValueError"
+    }
+  ]
+}
