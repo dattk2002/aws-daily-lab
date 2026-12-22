@@ -1170,7 +1170,7 @@
     {
       "id": "batch-0018",
       "trigger": "chạy 5 bài cho hôm nay",
-      "status": "in_progress",
+      "status": "complete",
       "note": "Substantive revisions of already-public lessons; not learner completion records.",
       "lessons": [
         {
@@ -1219,6 +1219,18 @@
           ],
           "summary": "Add timezone conversion cases, saved schedule readback and full-update field review including target payload, retry, dates and completion action.",
           "commitSubject": "docs(lesson-18-4): verify schedule timezone and saved target settings",
+          "recordedAt": "2026-12-22T17:20:03+07:00"
+        },
+        {
+          "id": "18-5",
+          "title": "Logs, hai lớp retry và tắt lịch",
+          "kind": "revision",
+          "contentPath": "content/day-18/5.md",
+          "artifacts": [
+            "labs/lambda-evidence/18-5-retry-and-shutdown.md"
+          ],
+          "summary": "Add async configuration readback and a delivery/execution/disable timeline with metric scope, delayed-log and cleanup evidence limits.",
+          "commitSubject": "docs(lesson-18-5): separate async retries and shutdown evidence",
           "recordedAt": "2026-12-22T17:20:03+07:00"
         }
       ]
