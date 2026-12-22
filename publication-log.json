@@ -1184,6 +1184,18 @@
           "summary": "Distinguish business batches, invocation IDs and retry attempts; add four delivery reasoning cases and atomic-write design boundaries.",
           "commitSubject": "docs(lesson-18-1): distinguish business events and invocation retries",
           "recordedAt": "2026-12-22T17:20:03+07:00"
+        },
+        {
+          "id": "18-2",
+          "title": "Hai role với quyền tối thiểu",
+          "kind": "revision",
+          "contentPath": "content/day-18/2.md",
+          "artifacts": [
+            "labs/lambda-evidence/18-2-permission-boundaries.md"
+          ],
+          "summary": "Add a complete group-scoped Scheduler trust example, six permission failure cases and separate caller PassRole from runtime permissions.",
+          "commitSubject": "docs(lesson-18-2): trace Scheduler and Lambda permission boundaries",
+          "recordedAt": "2026-12-22T17:20:03+07:00"
         }
       ]
     }
