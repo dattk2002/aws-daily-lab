@@ -57,7 +57,9 @@ function CodeBlock({ children }: ComponentProps<"pre">) {
           {copied}
         </button>
       </div>
-      <pre ref={ref}>{children}</pre>
+      <pre ref={ref} tabIndex={0} role="region" aria-label="Đoạn mã">
+        {children}
+      </pre>
     </div>
   );
 }
@@ -181,14 +183,12 @@ export function LessonReader({
     .filter((line) => /^## /.test(line))
     .map((line) => line.slice(3).trim());
   const jump = (title: string) =>
-    document
-      .getElementById(slug(title))
-      ?.scrollIntoView({
-        behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
-          ? "instant"
-          : "smooth",
-        block: "start",
-      });
+    document.getElementById(slug(title))?.scrollIntoView({
+      behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
+        ? "instant"
+        : "smooth",
+      block: "start",
+    });
   return (
     <>
       <nav className="breadcrumbs" aria-label="Đường dẫn">
