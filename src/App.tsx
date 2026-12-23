@@ -2,6 +2,7 @@ import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { days, answerChoices, lessonMap, lessons } from "./lib/content";
 import { emptyProgress, getCurrentDay, parseProgress } from "./lib/progress";
 import type { Progress } from "./lib/types";
+import cloudMark from "./assets/cloud.svg";
 import { Roadmap } from "./components/Roadmap";
 import { Labs } from "./components/Labs";
 import { Sources } from "./components/Sources";
@@ -9,11 +10,9 @@ import { Settings } from "./components/Settings";
 import {
   ArrowUpRight,
   BookOpen,
-  Cloud,
   FlaskConical,
   GitFork,
   Map,
-  Menu,
   Settings2,
   X,
 } from "./components/Icons";
@@ -49,6 +48,7 @@ const navigation = [
   { path: "today", title: "Hôm nay", icon: BookOpen },
   { path: "roadmap", title: "Lộ trình", icon: Map },
   { path: "labs", title: "Thực chiến", icon: FlaskConical },
+  { path: "settings", title: "Tiến độ", icon: Settings2 },
   { path: "sources", title: "Nguồn", icon: GitFork },
 ];
 
@@ -57,12 +57,10 @@ export default function App() {
   const [progress, setProgress] = useState(initial.progress);
   const [notice, setNotice] = useState(initial.notice);
   const [route, setRoute] = useState(getRoute);
-  const [menu, setMenu] = useState(false);
   const mainRef = useRef<HTMLElement>(null);
   useEffect(() => {
     const handler = () => {
       setRoute(getRoute());
-      setMenu(false);
       window.scrollTo(0, 0);
       mainRef.current?.focus({ preventScroll: true });
     };
@@ -119,20 +117,19 @@ export default function App() {
             href="#/today"
             aria-label="AWS Daily Lab — Hôm nay"
           >
-            <span className="brand-mark">
-              <Cloud size={22} strokeWidth={2} aria-hidden="true" />
-            </span>
+            <img
+              className="brand-mark"
+              src={cloudMark}
+              alt=""
+              width={32}
+              height={32}
+            />
             <span>
-              aws<span className="brand-separator">/</span>
-              <strong>daily lab</strong>
-              <span className="brand-dot">.</span>
+              <strong>AWS</strong>
+              <span className="brand-word"> Daily Lab</span>
             </span>
           </a>
-          <nav
-            id="main-navigation"
-            className={`main-navigation ${menu ? "menu-open" : ""}`}
-            aria-label="Điều hướng chính"
-          >
+          <nav className="main-navigation" aria-label="Điều hướng chính">
             {navigation.map((item) => (
               <a
                 key={item.path}
@@ -140,53 +137,13 @@ export default function App() {
                 aria-current={path === item.path ? "page" : undefined}
                 className={path === item.path ? "active" : ""}
               >
-                <item.icon size={15} aria-hidden="true" />
-                {item.title}
+                <item.icon size={16} aria-hidden="true" />
+                <span>{item.title}</span>
               </a>
             ))}
           </nav>
-          <div className="header-right">
-            <a
-              className={`header-progress ${path === "settings" ? "active" : ""}`}
-              href="#/settings"
-              aria-label={`Tiến độ: ${progress.completed.length} trên ${lessons.length} bài`}
-            >
-              <span className="header-progress-dot" />
-              {progress.completed.length}/{lessons.length}
-              <Settings2 size={15} aria-hidden="true" />
-            </a>
-            <a
-              className="github-link"
-              href="https://github.com/dattk2002/aws-daily-lab"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="Repository GitHub"
-            >
-              <GitFork size={20} aria-hidden="true" />
-            </a>
-            <button
-              className="mobile-menu"
-              aria-label={menu ? "Đóng điều hướng" : "Mở điều hướng"}
-              aria-expanded={menu}
-              aria-controls="main-navigation"
-              onClick={() => setMenu(!menu)}
-            >
-              {menu ? (
-                <X size={20} aria-hidden="true" />
-              ) : (
-                <Menu size={20} aria-hidden="true" />
-              )}
-            </button>
-          </div>
         </div>
       </header>
-      <div className="workspace-caption">
-        <span>NHẬT KÝ LÊN CLOUD</span>
-        <span>
-          {scheduled ? `Lịch dự kiến ${scheduled} · ` : ""}Từng bước nhỏ, mỗi
-          ngày.
-        </span>
-      </div>
       <main id="main" ref={mainRef} tabIndex={-1} className="main-container">
         {notice && (
           <div className="notice" role="alert">
@@ -241,22 +198,18 @@ export default function App() {
         </Suspense>
       </main>
       <footer className="site-footer">
-        <div>
-          <a className="brand footer-brand" href="#/today">
-            <Cloud size={18} aria-hidden="true" />
-            <span>
-              aws / <strong>daily lab.</strong>
-            </span>
-          </a>
-          <span>Học một chút. Xây được nhiều hơn.</span>
-        </div>
+        <span>AWS Daily Lab · Học một chút. Xây được nhiều hơn.</span>
+        <span>
+          {scheduled ? `Lịch dự kiến ${scheduled} · ` : ""}
+          Đã học {progress.completed.length}/{lessons.length} bài · Lưu trên
+          trình duyệt này
+        </span>
         <a
-          href="https://github.com/jamezmca/aws-full-course"
+          href="https://github.com/dattk2002/aws-daily-lab"
           target="_blank"
           rel="noreferrer"
         >
-          Lấy cảm hứng từ AWS Full Course
-          <ArrowUpRight size={13} aria-hidden="true" />
+          Mã nguồn <ArrowUpRight size={14} aria-hidden="true" />
         </a>
       </footer>
     </>
