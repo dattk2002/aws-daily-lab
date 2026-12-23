@@ -164,3 +164,47 @@ test("main learning screens have no serious accessibility violations", async ({
     expect(scan.violations).toEqual([]);
   }
 });
+
+test("wide lesson code can be scrolled with the keyboard", async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 812 });
+  await page.goto("./#/lesson/06-4");
+  await expect(
+    page.getByRole("heading", { name: "Tự kiểm tra" }),
+  ).toBeVisible();
+  const blocks = page.locator(".code-block pre");
+  const widths = await blocks.evaluateAll((elements) =>
+    elements.map((element) => element.scrollWidth > element.clientWidth),
+  );
+  const firstWideBlock = widths.indexOf(true);
+  expect(firstWideBlock).toBeGreaterThanOrEqual(0);
+  const code = blocks.nth(firstWideBlock);
+  await expect(code).toHaveAccessibleName("Đoạn mã");
+  await code.focus();
+  await expect(code).toBeFocused();
+  await page.keyboard.press("ArrowRight");
+  await expect
+    .poll(() => code.evaluate((element) => element.scrollLeft))
+    .toBeGreaterThan(0);
+});
+
+test("lesson contents stay available while reading a long article on desktop", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("./#/lesson/06-4");
+  await expect(
+    page.getByRole("heading", { name: "Tự kiểm tra" }),
+  ).toBeVisible();
+  await page
+    .getByRole("heading", { name: "Dọn dẹp", exact: true })
+    .scrollIntoViewIfNeeded();
+  const contents = page.getByRole("navigation", { name: "Mục lục bài học" });
+  await expect(
+    contents.getByRole("button", { name: "Mục tiêu", exact: true }),
+  ).toBeInViewport();
+  await contents.getByRole("button", { name: "Mục tiêu", exact: true }).click();
+  await expect(
+    page.getByRole("heading", { name: "Mục tiêu", exact: true }),
+  ).toBeInViewport();
+});
