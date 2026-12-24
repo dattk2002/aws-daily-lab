@@ -50,13 +50,11 @@ test("rejects corrupted import and supports export/import round trip", async ({
     .getByRole("button", { name: "Đánh dấu hoàn thành", exact: true })
     .click();
   await page.goto("./#/settings");
-  await page
-    .getByLabel("Nhập tệp tiến độ")
-    .setInputFiles({
-      name: "bad.json",
-      mimeType: "application/json",
-      buffer: Buffer.from('{"version":77}'),
-    });
+  await page.getByLabel("Nhập tệp tiến độ").setInputFiles({
+    name: "bad.json",
+    mimeType: "application/json",
+    buffer: Buffer.from('{"version":77}'),
+  });
   await expect(page.getByRole("alert")).toContainText("không hợp lệ");
   const downloadEvent = page.waitForEvent("download");
   await page.getByRole("button", { name: "Xuất tiến độ" }).click();
@@ -148,21 +146,52 @@ for (const width of [375, 768, 1440]) {
   });
 }
 
-test("main learning screens have no serious accessibility violations", async ({
-  page,
-}) => {
-  for (const route of ["", "#/lesson/01-1", "#/roadmap", "#/settings"]) {
+for (const [name, route] of [
+  ["home", ""],
+  ["lesson", "#/lesson/01-1"],
+  ["roadmap", "#/roadmap"],
+  ["settings", "#/settings"],
+]) {
+  test(`${name} has no accessibility violations`, async ({ page }) => {
     await page.goto("./" + route);
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
     if (route === "") {
       // Sample contrast after the entrance fade, rather than at a transient opacity.
-      await expect(page.locator(".architecture")).toHaveCSS("opacity", "1");
+      await expect(page.locator(".hero-details")).toHaveCSS("opacity", "1");
     }
     const scan = await new AxeBuilder({ page })
       .withTags(["wcag2a", "wcag2aa", "wcag21aa"])
       .analyze();
     expect(scan.violations).toEqual([]);
+  });
+}
+
+test("mobile navigation exposes every learning destination without a drawer", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 375, height: 812 });
+  await page.goto("./");
+  const navigation = page.getByRole("navigation", { name: "Điều hướng chính" });
+  for (const destination of [
+    "Hôm nay",
+    "Lộ trình",
+    "Thực chiến",
+    "Tiến độ",
+    "Nguồn",
+  ]) {
+    await expect(
+      navigation.getByRole("link", { name: destination, exact: true }),
+    ).toBeVisible();
   }
+  await navigation.getByRole("link", { name: "Tiến độ", exact: true }).click();
+  await expect(
+    page.getByRole("heading", { name: "Tiến độ thuộc về bạn." }),
+  ).toBeVisible();
+  await navigation.getByRole("link", { name: "Hôm nay", exact: true }).click();
+  await page.getByRole("link", { name: "Bắt đầu ngày đầu tiên" }).click();
+  await expect(
+    page.getByRole("heading", { name: "Tự kiểm tra" }),
+  ).toBeVisible();
 });
 
 test("wide lesson code can be scrolled with the keyboard", async ({ page }) => {
