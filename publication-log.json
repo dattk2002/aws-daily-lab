@@ -1234,6 +1234,26 @@
           "recordedAt": "2026-12-22T17:20:03+07:00"
         }
       ]
+    },
+    {
+      "id": "batch-0019",
+      "trigger": "hôm nay chạy 5 bài đi",
+      "status": "in_progress",
+      "note": "Substantive revisions of already-public lessons; not learner completion records.",
+      "lessons": [
+        {
+          "id": "19-1",
+          "title": "Sự cố 1: SSH timeout sau khi đổi mạng",
+          "kind": "revision",
+          "contentPath": "content/day-19/1.md",
+          "artifacts": [
+            "labs/incident-evidence/19-1-ssh-boundaries.md"
+          ],
+          "summary": "Add six SSH symptom cases, source and destination verification, independent SSM limits and honest recovery evidence.",
+          "commitSubject": "docs(lesson-19-1): add SSH failure boundaries and recovery evidence",
+          "recordedAt": "2026-12-24T14:15:25+07:00"
+        }
+      ]
     }
   ]
 }
