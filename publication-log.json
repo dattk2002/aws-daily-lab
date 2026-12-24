@@ -1264,6 +1264,18 @@
           "summary": "Add six RDS diagnostic cases, client-specific TLS verification limits and read-only database/schema probes.",
           "commitSubject": "docs(lesson-19-2): separate RDS client and connection-layer evidence",
           "recordedAt": "2026-12-24T14:15:25+07:00"
+        },
+        {
+          "id": "19-3",
+          "title": "Sự cố 3: target unhealthy dù app sống",
+          "kind": "revision",
+          "contentPath": "content/day-19/3.md",
+          "artifacts": [
+            "labs/incident-evidence/19-3-alb-health-cases.md"
+          ],
+          "summary": "Add six ALB health cases, probe Host and vhost reasoning, per-target readback and business-check limits.",
+          "commitSubject": "docs(lesson-19-3): add ALB reason-code and probe-host diagnosis",
+          "recordedAt": "2026-12-24T14:15:25+07:00"
         }
       ]
     }
