@@ -774,155 +774,184 @@ code,
   color: var(--accent);
 }
 .page-heading {
-  padding: 70px 0 38px;
-  max-width: 790px;
+  max-width: 840px;
+  padding: 26px 0 38px;
 }
 .page-heading .eyebrow {
-  margin-bottom: 20px;
-  color: var(--accent);
+  margin-bottom: 21px;
 }
 .page-heading h1 {
-  font-size: clamp(30px, 4vw, 50px);
-  line-height: 1.2;
+  font-size: clamp(34px, 4vw, 50px);
+  line-height: 1.25;
   margin-bottom: 20px;
 }
 .page-heading > p {
-  font-size: 14px;
-  color: var(--muted);
   max-width: 650px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.85;
+  margin-bottom: 0;
 }
 .filter-bar {
   display: flex;
-  gap: 15px;
+  gap: 14px;
   margin-bottom: 18px;
 }
 .search-field {
   display: flex;
   align-items: center;
   gap: 12px;
-  background: var(--surface);
-  border: 1px solid #435358;
-  border-radius: 5px;
-  padding: 0 16px;
   flex: 1;
+  background: white;
+  border: 1px solid #b3bacb;
+  border-radius: 12px;
+  padding-inline: 16px;
 }
 .search-field svg {
   color: var(--muted);
   flex-shrink: 0;
 }
 .search-field input {
-  background: none;
-  border: 0;
-  min-height: 49px;
-  width: 100%;
-  color: var(--text);
-  font-size: 13px;
   min-width: 0;
+  width: 100%;
+  min-height: 50px;
+  font-size: 14px;
+  border: 0;
+  background: none;
+  color: var(--text);
+}
+.search-field input::placeholder {
+  color: var(--muted);
+  opacity: 1;
 }
 .search-field:focus-within {
-  outline: 2px solid var(--accent);
+  outline: 3px solid var(--focus);
   outline-offset: 3px;
 }
 .search-field input:focus {
   outline: none;
 }
 .select-field select {
-  background: var(--surface);
-  border: 1px solid #435358;
-  color: var(--text);
-  border-radius: 5px;
-  min-height: 50px;
-  padding: 0 15px;
-  font-size: 12px;
   max-width: 100%;
+  min-height: 52px;
+  padding-inline: 15px;
+  border: 1px solid #b3bacb;
+  border-radius: 12px;
+  font-size: 13px;
+  color: var(--text);
+  background: white;
 }
 .filter-tabs {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  border-bottom: 1px solid var(--line);
-  margin-bottom: 28px;
+  margin-bottom: 26px;
 }
 .filter-tabs > div {
   display: flex;
-  gap: 18px;
+  gap: 3px;
+  padding: 4px;
+  background: #e9ebf3;
+  border: 1px solid var(--line);
+  border-radius: 999px;
 }
 .filter-tabs button {
-  padding: 14px 2px;
-  min-height: 48px;
+  min-height: 44px;
+  padding: 10px 18px;
   font-size: 12px;
   color: var(--muted);
-  border-bottom: 2px solid transparent;
+  border-radius: 999px;
 }
 .filter-tabs button.selected {
-  color: var(--accent);
-  border-color: var(--accent);
+  background: var(--ink);
+  color: white;
 }
 .filter-tabs > span {
-  font-size: 11px;
   color: var(--muted);
+  font-size: 12px;
   white-space: nowrap;
 }
 .roadmap-grid {
   display: grid;
-  gap: 13px;
+  gap: 16px;
 }
 .roadmap-day {
+  background: white;
   border: 1px solid var(--line);
-  background: var(--surface);
-  border-radius: 6px;
+  border-radius: 16px;
 }
 .roadmap-day > summary {
   list-style: none;
   display: flex;
-  gap: 24px;
   align-items: center;
+  gap: 23px;
+  min-height: 110px;
   padding: 24px;
   cursor: pointer;
+  border-radius: 16px;
 }
 .roadmap-day > summary::-webkit-details-marker {
   display: none;
 }
 .roadmap-day > summary:hover {
-  background: #26333666;
+  background: #f6fbfd;
 }
 .roadmap-number {
-  font-size: 21px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  flex-shrink: 0;
   color: var(--accent);
-  font-weight: 400;
+  background: var(--accent-soft);
+  font-size: 18px;
+}
+.roadmap-day:nth-child(4n + 2) .roadmap-number {
+  color: #46622e;
+  background: #eaf6dc;
+}
+.roadmap-day:nth-child(4n + 3) .roadmap-number {
+  color: #4c5792;
+  background: #ecedfc;
+}
+.roadmap-day:nth-child(4n + 4) .roadmap-number {
+  color: #6c5880;
+  background: #f0eaf6;
 }
 .roadmap-day-info {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 7px;
   flex: 1;
   min-width: 0;
 }
 .tiny-label {
-  font-size: 9px;
   color: var(--muted);
+  font-size: 11px;
 }
 .roadmap-day-info strong {
-  font-size: 16px;
-  font-weight: 500;
+  font-size: 18px;
   line-height: 1.5;
+  font-weight: 550;
 }
 .roadmap-day-info > span:last-child {
-  font-size: 11px;
   color: var(--muted);
+  font-size: 13px;
   line-height: 1.7;
 }
 .roadmap-count {
   display: flex;
   align-items: center;
-  gap: 9px;
-  font-size: 11px;
+  gap: 8px;
   color: var(--mint);
+  font-size: 12px;
   white-space: nowrap;
 }
 .details-chevron {
   color: var(--muted);
+  flex-shrink: 0;
 }
 .roadmap-day[open] .details-chevron {
   transform: rotate(180deg);
@@ -931,13 +960,16 @@ code,
   padding: 0 24px 10px;
 }
 .empty-state {
-  min-height: 380px;
+  min-height: 360px;
+  padding: 50px 24px;
   display: flex;
   align-items: center;
   justify-content: center;
   flex-direction: column;
   text-align: center;
-  padding: 50px 20px;
+  background: #f0f2f9;
+  border: 1px solid var(--line);
+  border-radius: 16px;
 }
 .empty-state > svg {
   color: var(--muted);
@@ -946,14 +978,14 @@ code,
 .empty-state h1,
 .empty-state h2 {
   font-size: 27px;
-  font-weight: 500;
 }
 .empty-state p {
+  max-width: 520px;
   color: var(--muted);
-  font-size: 13px;
+  font-size: 14px;
 }
 .empty-state .button {
-  margin-top: 15px;
+  margin-top: 12px;
 }
 .breadcrumbs {
   display: flex;
@@ -1714,12 +1746,6 @@ code,
   }
 }
 @media (max-width: 800px) {
-  .page-heading {
-    padding: 50px 0 25px;
-  }
-  .page-heading h1 {
-    font-size: 37px;
-  }
   .reader-layout {
     grid-template-columns: minmax(0, 1fr);
     gap: 0;
@@ -1755,74 +1781,6 @@ code,
   }
 }
 @media (max-width: 600px) {
-  .page-heading {
-    padding: 40px 0 22px;
-  }
-  .page-heading > .eyebrow {
-    font-size: 9px;
-  }
-  .page-heading h1 {
-    font-size: 32px;
-    line-height: 1.25;
-  }
-  .page-heading p {
-    font-size: 13px;
-  }
-  .filter-bar {
-    gap: 10px;
-    flex-direction: column;
-  }
-  .search-field input {
-    font-size: 12px;
-    min-height: 48px;
-  }
-  .select-field select {
-    width: 100%;
-    font-size: 12px;
-    min-height: 45px;
-  }
-  .filter-tabs {
-    gap: 10px;
-  }
-  .filter-tabs > div {
-    gap: 14px;
-  }
-  .filter-tabs button {
-    font-size: 10px;
-    white-space: nowrap;
-    min-height: 47px;
-  }
-  .filter-tabs > span {
-    font-size: 9px;
-  }
-  .roadmap-day > summary {
-    padding: 20px 15px;
-    gap: 13px;
-  }
-  .roadmap-number {
-    font-size: 19px;
-  }
-  .roadmap-day-info strong {
-    font-size: 14px;
-  }
-  .roadmap-day-info > span:last-child {
-    font-size: 10px;
-    line-height: 1.7;
-  }
-  .tiny-label {
-    font-size: 8px;
-  }
-  .roadmap-count {
-    font-size: 10px;
-    gap: 5px;
-  }
-  .roadmap-count svg {
-    display: none;
-  }
-  .details-chevron {
-    width: 14px;
-    flex-shrink: 0;
-  }
   .breadcrumbs {
     font-size: 10px;
     padding: 24px 0;
@@ -2316,6 +2274,69 @@ code,
     flex-direction: column;
     gap: 10px;
     font-size: 10px;
+  }
+  .page-heading {
+    padding: 14px 0 29px;
+  }
+  .page-heading h1 {
+    font-size: clamp(29px, 7.8vw, 40px);
+  }
+  .page-heading > p {
+    font-size: 14px;
+  }
+  .filter-bar {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .select-field select {
+    width: 100%;
+  }
+  .filter-tabs {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .filter-tabs > div {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .filter-tabs button {
+    font-size: 11px;
+    padding-inline: 11px;
+  }
+  .filter-tabs > span {
+    font-size: 11px;
+  }
+  .roadmap-day > summary {
+    padding: 20px 15px;
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .roadmap-number {
+    width: 33px;
+    height: 33px;
+    font-size: 14px;
+    margin-top: 4px;
+  }
+  .roadmap-day-info strong {
+    font-size: 16px;
+  }
+  .roadmap-day-info > span:last-child {
+    font-size: 12px;
+  }
+  .tiny-label {
+    font-size: 10px;
+  }
+  .roadmap-count {
+    font-size: 11px;
+    margin-top: 12px;
+    gap: 4px;
+  }
+  .roadmap-count svg {
+    display: none;
+  }
+  .details-chevron {
+    width: 14px;
+    margin-top: 14px;
   }
   .roadmap-day > .lesson-list {
     padding-inline: 15px;
