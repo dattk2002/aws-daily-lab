@@ -1276,6 +1276,18 @@
           "summary": "Add six ALB health cases, probe Host and vhost reasoning, per-target readback and business-check limits.",
           "commitSubject": "docs(lesson-19-3): add ALB reason-code and probe-host diagnosis",
           "recordedAt": "2026-12-24T14:15:25+07:00"
+        },
+        {
+          "id": "19-4",
+          "title": "Sự cố 4: release xanh nhưng nghiệp vụ hỏng",
+          "kind": "revision",
+          "contentPath": "content/day-19/4.md",
+          "artifacts": [
+            "labs/incident-evidence/19-4-rollback-decision.md"
+          ],
+          "summary": "Add a mixed-revision timeline, three rollback decision branches and artifact, fleet and business recovery gates.",
+          "commitSubject": "docs(lesson-19-4): gate rollback on artifact schema and fleet evidence",
+          "recordedAt": "2026-12-24T14:15:25+07:00"
         }
       ]
     }
