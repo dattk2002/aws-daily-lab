@@ -1238,7 +1238,7 @@
     {
       "id": "batch-0019",
       "trigger": "hôm nay chạy 5 bài đi",
-      "status": "in_progress",
+      "status": "complete",
       "note": "Substantive revisions of already-public lessons; not learner completion records.",
       "lessons": [
         {
@@ -1287,6 +1287,18 @@
           ],
           "summary": "Add a mixed-revision timeline, three rollback decision branches and artifact, fleet and business recovery gates.",
           "commitSubject": "docs(lesson-19-4): gate rollback on artifact schema and fleet evidence",
+          "recordedAt": "2026-12-24T14:15:25+07:00"
+        },
+        {
+          "id": "19-5",
+          "title": "Sự cố 5: phí tiếp tục sau khi đóng lab",
+          "kind": "revision",
+          "contentPath": "content/day-19/5.md",
+          "artifacts": [
+            "labs/incident-evidence/19-5-cost-time-windows.md"
+          ],
+          "summary": "Add five cost cases, timezone and usage-window reasoning, inventory scope and delayed billing evidence.",
+          "commitSubject": "docs(lesson-19-5): distinguish billing windows and retained resources",
           "recordedAt": "2026-12-24T14:15:25+07:00"
         }
       ]
