@@ -5,7 +5,6 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { days, lessons } from "../lib/content";
 import { getCurrentDay } from "../lib/progress";
 import type { Progress } from "../lib/types";
-import { Architecture } from "./Architecture";
 import { LessonList } from "./LessonList";
 import {
   ArrowRight,
@@ -13,8 +12,11 @@ import {
   Check,
   ChevronRight,
   Clock3,
-  FlaskConical,
   Terminal,
+  FlaskConical,
+  BookOpen,
+  Layers3,
+  Map,
 } from "./Icons";
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
@@ -32,28 +34,28 @@ export function Dashboard({ progress }: { progress: Progress }) {
     () => {
       const media = gsap.matchMedia();
       media.add("(prefers-reduced-motion: no-preference)", () => {
-        gsap.from(".architecture", {
-          y: 15,
+        gsap.from(".hero .reveal", {
+          y: 18,
           opacity: 0,
-          scale: 0.98,
-          duration: 0.65,
-          ease: "power2.out",
-        });
-        gsap.from(".reveal", {
-          y: 15,
-          duration: 0.5,
+          duration: 0.6,
           stagger: 0.08,
           ease: "power2.out",
         });
-        gsap.from(".practice-copy", {
+        gsap.from(".facts", {
           y: 12,
-          scrollTrigger: {
-            trigger: ".practice-card",
-            start: "top 95%",
-            end: "top 65%",
-            scrub: true,
-          },
+          duration: 0.55,
+          ease: "power2.out",
         });
+        gsap.utils
+          .toArray<HTMLElement>(".journey-stage, .practice-card")
+          .forEach((element) => {
+            gsap.from(element, {
+              y: 16,
+              duration: 0.5,
+              ease: "power2.out",
+              scrollTrigger: { trigger: element, start: "top 95%", once: true },
+            });
+          });
       });
       return () => media.revert();
     },
@@ -61,16 +63,18 @@ export function Dashboard({ progress }: { progress: Progress }) {
   );
   return (
     <div ref={scope}>
-      <section className="hero">
+      <section className="hero" aria-label="Bắt đầu học AWS">
+        <div className="eyebrow hero-kicker reveal">
+          <span className="small-line" aria-hidden="true" /> HỌC NHỎ. LÀM THẬT.
+        </div>
         <div className="hero-copy reveal">
-          <div className="eyebrow">
-            <span className="small-line" /> HỌC NHỎ. LÀM THẬT.
-          </div>
           <h1>
             Mỗi ngày một bước.
             <br />
             <span>Tự tin trên AWS.</span>
           </h1>
+        </div>
+        <div className="hero-details reveal">
           <p>
             Biến một khóa học lớn thành những bước vừa sức. Hiểu cách hoạt động,
             tự tay triển khai và biết vì sao hệ thống chạy.
@@ -85,49 +89,60 @@ export function Dashboard({ progress }: { progress: Progress }) {
               <ArrowRight size={17} aria-hidden="true" />
             </a>
             <a className="button secondary" href="#/roadmap">
-              Khám phá lộ trình
+              Khám phá lộ trình <ArrowUpRight size={15} aria-hidden="true" />
             </a>
           </div>
-          <span className="hero-footnote">
-            Dành cho developer bắt đầu với AWS. Nội dung tiếng Việt.
-          </span>
         </div>
-        <Architecture />
       </section>
-      <div className="facts reveal">
+      <div className="facts" aria-label="Tổng quan lộ trình">
         <div>
-          <strong>
-            100<span>bài nhỏ</span>
-          </strong>
-          <p>Mỗi bài một mục tiêu rõ ràng</p>
+          <span className="stat-icon">
+            <Layers3 size={21} aria-hidden="true" />
+          </span>
+          <div>
+            <strong>
+              {lessons.length}
+              <span>bài học</span>
+            </strong>
+            <p>Mỗi bài một mục tiêu rõ ràng</p>
+          </div>
         </div>
         <div>
-          <strong>
-            20<span>ngày học</span>
-          </strong>
-          <p>Từ nền tảng đến vận hành</p>
+          <span className="stat-icon">
+            <BookOpen size={21} aria-hidden="true" />
+          </span>
+          <div>
+            <strong>
+              {progress.completed.length}
+              <span>bài đã hoàn thành</span>
+            </strong>
+            <p>Tiến độ do bạn tự đánh dấu</p>
+            <div
+              className="progress-track"
+              role="progressbar"
+              aria-label="Tổng tiến độ"
+              aria-valuenow={progress.completed.length}
+              aria-valuemin={0}
+              aria-valuemax={lessons.length}
+            >
+              <span
+                style={{
+                  width: `${(progress.completed.length / lessons.length) * 100}%`,
+                }}
+              />
+            </div>
+          </div>
         </div>
         <div>
-          <strong>
-            5<span>bài mỗi ngày</span>
-          </strong>
-          <p>Học theo nhịp của bạn</p>
-        </div>
-        <div className="facts-progress">
-          <span className="text-muted">Hành trình của bạn</span>
-          <strong>
-            {progress.completed.length}
-            <span>/ {lessons.length} bài</span>
-          </strong>
-          <div
-            className="progress-track"
-            role="progressbar"
-            aria-label="Tổng tiến độ"
-            aria-valuenow={progress.completed.length}
-            aria-valuemin={0}
-            aria-valuemax={100}
-          >
-            <span style={{ width: `${progress.completed.length}%` }} />
+          <span className="stat-icon">
+            <Map size={21} aria-hidden="true" />
+          </span>
+          <div>
+            <strong>
+              {days.length}
+              <span>ngày học</span>
+            </strong>
+            <p>5 bài mỗi ngày, theo nhịp của bạn</p>
           </div>
         </div>
       </div>

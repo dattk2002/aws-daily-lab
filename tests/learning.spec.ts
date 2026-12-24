@@ -146,23 +146,25 @@ for (const width of [375, 768, 1440]) {
   });
 }
 
-test("main learning screens have no serious accessibility violations", async ({
-  page,
-}) => {
-  for (const route of ["", "#/lesson/01-1", "#/roadmap", "#/settings"]) {
+for (const [name, route] of [
+  ["home", ""],
+  ["lesson", "#/lesson/01-1"],
+  ["roadmap", "#/roadmap"],
+  ["settings", "#/settings"],
+]) {
+  test(`${name} has no accessibility violations`, async ({ page }) => {
     await page.goto("./" + route);
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
     if (route === "") {
       // Sample contrast after the entrance fade, rather than at a transient opacity.
-      await expect(page.locator(".architecture")).toHaveCSS("opacity", "1");
+      await expect(page.locator(".hero-details")).toHaveCSS("opacity", "1");
     }
     const scan = await new AxeBuilder({ page })
       .withTags(["wcag2a", "wcag2aa", "wcag21aa"])
       .analyze();
     expect(scan.violations).toEqual([]);
-  }
-});
-
+  });
+}
 
 test("mobile navigation exposes every learning destination without a drawer", async ({
   page,
