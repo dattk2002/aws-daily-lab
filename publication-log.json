@@ -1252,6 +1252,18 @@
           "summary": "Add six SSH symptom cases, source and destination verification, independent SSM limits and honest recovery evidence.",
           "commitSubject": "docs(lesson-19-1): add SSH failure boundaries and recovery evidence",
           "recordedAt": "2026-12-24T14:15:25+07:00"
+        },
+        {
+          "id": "19-2",
+          "title": "Sự cố 2: phân biệt RDS timeout với lỗi TLS",
+          "kind": "revision",
+          "contentPath": "content/day-19/2.md",
+          "artifacts": [
+            "labs/incident-evidence/19-2-rds-layer-evidence.md"
+          ],
+          "summary": "Add six RDS diagnostic cases, client-specific TLS verification limits and read-only database/schema probes.",
+          "commitSubject": "docs(lesson-19-2): separate RDS client and connection-layer evidence",
+          "recordedAt": "2026-12-24T14:15:25+07:00"
         }
       ]
     }
