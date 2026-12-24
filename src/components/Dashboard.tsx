@@ -5,6 +5,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { days, lessons } from "../lib/content";
 import { getCurrentDay } from "../lib/progress";
 import type { Progress } from "../lib/types";
+import practicePhoto from "../assets/server-room.webp";
 import { LessonList } from "./LessonList";
 import {
   ArrowRight,
@@ -12,7 +13,6 @@ import {
   Check,
   ChevronRight,
   Clock3,
-  Terminal,
   FlaskConical,
   BookOpen,
   Layers3,
@@ -198,7 +198,7 @@ export function Dashboard({ progress }: { progress: Progress }) {
           </div>
           <aside className="journey-panel">
             <div className="journey-title">
-              <span className="eyebrow">CHẶNG ĐƯỜNG PHÍA TRƯỚC</span>
+              <h3>Chặng đường phía trước</h3>
               <span className="mono">20D</span>
             </div>
             {[
@@ -230,17 +230,17 @@ export function Dashboard({ progress }: { progress: Progress }) {
                 start: 13,
                 end: 20,
               },
-            ].map((stage) => (
+            ].map((stage, index) => (
               <a
                 href={`#/roadmap?day=${stage.start}`}
                 key={stage.start}
                 className={`journey-stage ${day.day >= stage.start && day.day <= stage.end ? "active" : ""}`}
               >
-                <span className="stage-dot">
+                <span className="stage-dot" aria-hidden="true">
                   {day.day > stage.end ? (
-                    <Check size={12} aria-hidden="true" />
+                    <Check size={17} />
                   ) : (
-                    ""
+                    String(index + 1).padStart(2, "0")
                   )}
                 </span>
                 <div>
@@ -280,37 +280,27 @@ export function Dashboard({ progress }: { progress: Progress }) {
             <ArrowUpRight size={16} aria-hidden="true" />
           </a>
         </div>
-        <div
-          className="terminal-preview"
-          aria-label="Ví dụ kiểm tra ứng dụng local"
-        >
-          <div className="terminal-top">
-            <Terminal size={14} aria-hidden="true" />
-            <span>local → cloud</span>
-            <span className="terminal-lights">● ● ●</span>
-          </div>
-          <pre>
-            <code>
-              <span className="terminal-comment">
-                # Bắt đầu từ một request nhỏ
-              </span>
-              {"\n"}
-              <span className="terminal-prompt">$</span> curl
-              localhost:3000/health{"\n\n"}
-              <span className="terminal-response">{'{ "status": "ok" }'}</span>
-              {"\n\n"}
-              <span className="terminal-comment">
-                # Sau đó, hiểu mọi lớp phía sau nó.
-              </span>
-              {"\n"}
-              <span className="terminal-prompt">$</span>{" "}
-              <span className="cursor-block">▌</span>
-            </code>
-          </pre>
-          <div className="terminal-caption">
-            Minh họa kết quả mong đợi của lab
-          </div>
-        </div>
+        <figure className="practice-visual">
+          <img
+            src={practicePhoto}
+            alt="Những tủ máy chủ với cáp mạng và đèn trạng thái."
+            width={1200}
+            height={673}
+            loading="lazy"
+            decoding="async"
+          />
+          <figcaption>
+            <span>Ảnh hạ tầng minh họa</span>
+            <a
+              href="https://unsplash.com/photos/cable-network-M5tzZtFCOfs"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Taylor Vick / Unsplash{" "}
+              <ArrowUpRight size={13} aria-hidden="true" />
+            </a>
+          </figcaption>
+        </figure>
       </section>
     </div>
   );
