@@ -1332,6 +1332,18 @@
           "summary": "Align Node requirements with each package, preserve existing env files and add seven deployment gates with explicit PostgreSQL integration env loading.",
           "commitSubject": "docs(lesson-20-2): correct runtime requirements and integration gates",
           "recordedAt": "2026-12-25T12:15:19+07:00"
+        },
+        {
+          "id": "20-3",
+          "title": "Capstone: đo, gây lỗi local và giải thích",
+          "kind": "revision",
+          "contentPath": "content/day-20/3.md",
+          "artifacts": [
+            "labs/capstone-evidence/20-3-measurement-accounting.md"
+          ],
+          "summary": "Add transport exit codes to the measurement loop, correct DB-lookup and normalized redirect probes, and add synthetic percentile accounting plus three-phase fault evidence.",
+          "commitSubject": "docs(lesson-20-3): account for curl failures and valid redirect probes",
+          "recordedAt": "2026-12-25T12:15:19+07:00"
         }
       ]
     }
