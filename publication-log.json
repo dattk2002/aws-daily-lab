@@ -1320,6 +1320,18 @@
           "summary": "Add requirement-to-evidence mapping, three architecture tradeoffs and explicitly unverified recovery objectives.",
           "commitSubject": "docs(lesson-20-1): connect design choices to acceptance and recovery goals",
           "recordedAt": "2026-12-25T12:15:19+07:00"
+        },
+        {
+          "id": "20-2",
+          "title": "Capstone: checklist triển khai có điểm dừng",
+          "kind": "revision",
+          "contentPath": "content/day-20/2.md",
+          "artifacts": [
+            "labs/capstone-evidence/20-2-checkpoint-gates.md"
+          ],
+          "summary": "Align Node requirements with each package, preserve existing env files and add seven deployment gates with explicit PostgreSQL integration env loading.",
+          "commitSubject": "docs(lesson-20-2): correct runtime requirements and integration gates",
+          "recordedAt": "2026-12-25T12:15:19+07:00"
         }
       ]
     }
