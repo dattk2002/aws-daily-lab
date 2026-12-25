@@ -1302,6 +1302,26 @@
           "recordedAt": "2026-12-24T14:15:25+07:00"
         }
       ]
+    },
+    {
+      "id": "batch-0020",
+      "trigger": "chạy 5 bài cho hôm nay đi",
+      "status": "in_progress",
+      "note": "Substantive revisions of already-public lessons; not learner completion records.",
+      "lessons": [
+        {
+          "id": "20-1",
+          "title": "Capstone: thiết kế từ yêu cầu và ranh giới",
+          "kind": "revision",
+          "contentPath": "content/day-20/1.md",
+          "artifacts": [
+            "labs/capstone-evidence/20-1-design-acceptance.md"
+          ],
+          "summary": "Add requirement-to-evidence mapping, three architecture tradeoffs and explicitly unverified recovery objectives.",
+          "commitSubject": "docs(lesson-20-1): connect design choices to acceptance and recovery goals",
+          "recordedAt": "2026-12-25T12:15:19+07:00"
+        }
+      ]
     }
   ]
 }
