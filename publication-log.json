@@ -1306,7 +1306,7 @@
     {
       "id": "batch-0020",
       "trigger": "chạy 5 bài cho hôm nay đi",
-      "status": "in_progress",
+      "status": "complete",
       "note": "Substantive revisions of already-public lessons; not learner completion records.",
       "lessons": [
         {
@@ -1356,6 +1356,18 @@
           "summary": "Add six claim review cases, scoped revision and timestamp requirements, a private evidence index and redaction checks.",
           "commitSubject": "docs(lesson-20-4): trace claims to scoped release evidence",
           "recordedAt": "2026-12-25T12:15:19+07:00"
+        },
+        {
+          "id": "20-5",
+          "title": "Capstone: teardown và kiểm kê cuối",
+          "kind": "revision",
+          "contentPath": "content/day-20/5.md",
+          "artifacts": [
+            "labs/capstone-evidence/20-5-retention-dependencies.md"
+          ],
+          "summary": "Correct scaling-policy versus capacity semantics, add min/max readback and warm-pool checks, and separate teardown decisions from verified states and backup/key dependencies.",
+          "commitSubject": "docs(lesson-20-5): verify teardown capacity and retained data dependencies",
+          "recordedAt": "2026-12-25T12:15:20+07:00"
         }
       ]
     }
