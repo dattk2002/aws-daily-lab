@@ -1344,6 +1344,18 @@
           "summary": "Add transport exit codes to the measurement loop, correct DB-lookup and normalized redirect probes, and add synthetic percentile accounting plus three-phase fault evidence.",
           "commitSubject": "docs(lesson-20-3): account for curl failures and valid redirect probes",
           "recordedAt": "2026-12-25T12:15:19+07:00"
+        },
+        {
+          "id": "20-4",
+          "title": "Capstone: hồ sơ bằng chứng có thể kiểm tra",
+          "kind": "revision",
+          "contentPath": "content/day-20/4.md",
+          "artifacts": [
+            "labs/capstone-evidence/20-4-claim-traceability.md"
+          ],
+          "summary": "Add six claim review cases, scoped revision and timestamp requirements, a private evidence index and redaction checks.",
+          "commitSubject": "docs(lesson-20-4): trace claims to scoped release evidence",
+          "recordedAt": "2026-12-25T12:15:19+07:00"
         }
       ]
     }
