@@ -1400,6 +1400,18 @@
           "summary": "Trace parameter and resource references, explain output secrecy limits and provide an optional isolated stack creation exercise with explicit identity and permission prerequisites.",
           "commitSubject": "docs(lesson-21-2): add parameters references and scoped stack exercise",
           "recordedAt": "2026-12-30T12:06:49+07:00"
+        },
+        {
+          "id": "21-3",
+          "title": "Change set: đọc tác động trước khi cập nhật",
+          "kind": "new",
+          "contentPath": "content/day-21/3.md",
+          "artifacts": [
+            "labs/cloudformation/21-3-change-review.md"
+          ],
+          "summary": "Review five update proposals, separate logical identity from rename assumptions and provide a scoped parameter-only change-set exercise with execution gates.",
+          "commitSubject": "docs(lesson-21-3): add change-set review and replacement decisions",
+          "recordedAt": "2026-12-30T12:06:49+07:00"
         }
       ]
     }
