@@ -1374,7 +1374,7 @@
     {
       "id": "batch-0021",
       "trigger": "chạy 5 bài hôm nay",
-      "status": "in_progress",
+      "status": "complete",
       "note": "New lessons beyond the original 100-lesson roadmap, explicitly requested on 2026-12-30; not learner completion records.",
       "lessons": [
         {
@@ -1424,6 +1424,18 @@
           "summary": "Use six synthetic cases to distinguish drift operation status, resource status, omitted coverage and data verification; provide scoped detection commands.",
           "commitSubject": "docs(lesson-21-4): add drift coverage and resource evidence exercises",
           "recordedAt": "2026-12-30T12:06:49+07:00"
+        },
+        {
+          "id": "21-5",
+          "title": "Xóa stack, Retain và tài nguyên còn lại",
+          "kind": "new",
+          "contentPath": "content/day-21/5.md",
+          "artifacts": [
+            "labs/cloudformation/21-5-retention-ledger.md"
+          ],
+          "summary": "Distinguish removal from replacement policies and add per-resource retention ownership, versioned-bucket cleanup decisions and scoped stack deletion checks.",
+          "commitSubject": "docs(lesson-21-5): add stack teardown and retained-resource ownership",
+          "recordedAt": "2026-12-30T12:06:50+07:00"
         }
       ]
     }
