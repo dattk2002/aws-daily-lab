@@ -1412,6 +1412,18 @@
           "summary": "Review five update proposals, separate logical identity from rename assumptions and provide a scoped parameter-only change-set exercise with execution gates.",
           "commitSubject": "docs(lesson-21-3): add change-set review and replacement decisions",
           "recordedAt": "2026-12-30T12:06:49+07:00"
+        },
+        {
+          "id": "21-4",
+          "title": "Drift: so sánh cấu hình mong muốn và thực tế",
+          "kind": "new",
+          "contentPath": "content/day-21/4.md",
+          "artifacts": [
+            "labs/cloudformation/21-4-drift-cases.json"
+          ],
+          "summary": "Use six synthetic cases to distinguish drift operation status, resource status, omitted coverage and data verification; provide scoped detection commands.",
+          "commitSubject": "docs(lesson-21-4): add drift coverage and resource evidence exercises",
+          "recordedAt": "2026-12-30T12:06:49+07:00"
         }
       ]
     }

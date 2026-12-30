@@ -1,0 +1,43 @@
+{
+  "scope": "Synthetic reasoning cases; no AWS operation has run",
+  "cases": [
+    {
+      "id": "versioning-outside-stack",
+      "expected": "VersioningConfiguration.Status = Enabled, explicitly in template",
+      "observed": "Suspended through S3 outside CloudFormation",
+      "conclusion": "A supported, successfully checked property difference can yield MODIFIED; inspect the resource property diff",
+      "action": "Review whether to restore actual configuration or adopt the approved change in code"
+    },
+    {
+      "id": "unsupported-resource",
+      "resourceStatus": "NOT_CHECKED",
+      "conclusion": "No verdict on this resource; not evidence of compliance",
+      "action": "Check resource-type support and gather service-level evidence"
+    },
+    {
+      "id": "operation-in-progress",
+      "operationStatus": "DETECTION_IN_PROGRESS",
+      "conclusion": "Detection has not finished",
+      "action": "Poll the exact detection ID; do not reuse a previous stack status as this result"
+    },
+    {
+      "id": "partial-failure",
+      "operationStatus": "DETECTION_FAILED",
+      "conclusion": "Coverage is incomplete even if another resource has a valid result",
+      "action": "Inspect reason and per-resource status; repair scoped permissions or unsupported conditions before rerun"
+    },
+    {
+      "id": "object-content",
+      "resourceStatus": "IN_SYNC",
+      "observed": "An application evidence object is missing",
+      "conclusion": "Bucket property comparison does not validate object contents or application behavior",
+      "action": "Use separately authorized object inventory and business verification"
+    },
+    {
+      "id": "omitted-default",
+      "expected": "A property is absent from a different template and only has a service default",
+      "conclusion": "Do not assume omitted resource defaults are compared by drift detection",
+      "action": "Declare supported properties explicitly when they must be tracked"
+    }
+  ]
+}
