@@ -1388,6 +1388,18 @@
           "summary": "Introduce template versus deployed resource boundaries with an original private S3 template; enable consecutive roadmap expansion and preserve legacy progress.",
           "commitSubject": "docs(lesson-21-1): add CloudFormation foundations and extend roadmap",
           "recordedAt": "2026-12-30T12:06:37+07:00"
+        },
+        {
+          "id": "21-2",
+          "title": "Parameters, Ref và Outputs không chứa secret",
+          "kind": "new",
+          "contentPath": "content/day-21/2.md",
+          "artifacts": [
+            "labs/cloudformation/21-2-reference-map.md"
+          ],
+          "summary": "Trace parameter and resource references, explain output secrecy limits and provide an optional isolated stack creation exercise with explicit identity and permission prerequisites.",
+          "commitSubject": "docs(lesson-21-2): add parameters references and scoped stack exercise",
+          "recordedAt": "2026-12-30T12:06:49+07:00"
         }
       ]
     }
