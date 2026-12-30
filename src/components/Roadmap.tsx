@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { days } from "../lib/content";
+import { days, lessons } from "../lib/content";
 import type { Progress } from "../lib/types";
 import { LessonList } from "./LessonList";
 import { Search, CheckCircle2, ChevronDown } from "./Icons";
@@ -42,8 +42,8 @@ export function Roadmap({ progress }: { progress: Progress }) {
           <span>Một hành trình rõ ràng.</span>
         </h1>
         <p>
-          20 ngày, 100 bài học. Học tuần tự, quay lại ôn tập, hoặc tìm đúng điều
-          bạn đang cần.
+          {days.length} ngày, {lessons.length} bài học. Học tuần tự, quay lại ôn
+          tập, hoặc tìm đúng điều bạn đang cần.
         </p>
       </header>
       <div className="filter-bar">

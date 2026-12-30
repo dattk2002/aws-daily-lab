@@ -1,6 +1,6 @@
-# Lộ trình chi tiết — 100 bài nhỏ
+# Lộ trình chi tiết — các bài đã có
 
-Mỗi nhóm ngày có 5 bài. Dùng [website](https://dattk2002.github.io/aws-daily-lab/) để làm quiz và lưu tiến độ.
+Hiện có 105 bài trong 21 nhóm ngày, mỗi nhóm 5 bài. Lộ trình tiếp tục mở rộng; xem [các chặng dự kiến](ROADMAP-NEXT.md), chưa phải bài đã xuất bản. Dùng [website](https://dattk2002.github.io/aws-daily-lab/) để làm quiz và lưu tiến độ.
 
 ## Ngày 01 — Hiểu hệ thống cần xây
 
@@ -201,3 +201,13 @@ Hoàn thiện thiết kế URL shortener, chạy checklist kiểm thử có bằ
 - [Capstone: đo, gây lỗi local và giải thích](../content/day-20/3.md) · khoảng 15 phút
 - [Capstone: hồ sơ bằng chứng có thể kiểm tra](../content/day-20/4.md) · khoảng 10 phút
 - [Capstone: teardown và kiểm kê cuối](../content/day-20/5.md) · khoảng 20 phút
+
+## Ngày 21 — Infrastructure as Code với CloudFormation
+
+Đọc template, theo dấu references, review change set, phát hiện drift và quản lý tài nguyên được giữ lại. Bài local không cần AWS; nhánh cloud là tùy chọn do người học chủ động chạy.
+
+- [Template và stack: đưa hạ tầng vào Git](../content/day-21/1.md) · khoảng 15 phút
+- [Parameters, Ref và Outputs không chứa secret](../content/day-21/2.md) · khoảng 20 phút
+- [Change set: đọc tác động trước khi cập nhật](../content/day-21/3.md) · khoảng 20 phút
+- [Drift: so sánh cấu hình mong muốn và thực tế](../content/day-21/4.md) · khoảng 15 phút
+- [Xóa stack, Retain và tài nguyên còn lại](../content/day-21/5.md) · khoảng 20 phút

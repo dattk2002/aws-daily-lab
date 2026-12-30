@@ -1,5 +1,62 @@
 import { test, expect } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
+import { globSync } from "node:fs";
+
+test("a learner finishing the original roadmap can continue and back up new lessons", async ({ page }) => {
+  const publishedLessonCount = globSync("content/day-*/*.md").length;
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  const completed = Array.from({ length: 20 }, (_, day) =>
+    Array.from({ length: 5 }, (_, lesson) =>
+      `${String(day + 1).padStart(2, "0")}-${lesson + 1}`,
+    ),
+  ).flat();
+  await page.goto("./#/settings");
+  page.once("dialog", (dialog) => dialog.accept());
+  await page.getByLabel("Nhập tệp tiến độ").setInputFiles({
+    name: "original-roadmap.json",
+    mimeType: "application/json",
+    buffer: Buffer.from(JSON.stringify({
+      version: 1, completed, answers: { "01-1": 0 },
+      notes: { "01-1": "Ghi chú từ lộ trình cũ" },
+    })),
+  });
+  await expect(page.getByRole("status")).toContainText("Đã nhập tiến độ");
+  await page.goto("./");
+  await page.getByRole("link", { name: "Tiếp tục học", exact: true }).click();
+  await expect(page).toHaveURL(/lesson\/21-1$/);
+  await expect(page.getByRole("heading", { name: "Tự kiểm tra" })).toBeVisible();
+  await page.getByRole("radio").nth(1).check();
+  await page.getByRole("button", { name: "Kiểm tra đáp án" }).click();
+  await expect(page.getByTestId("quiz-feedback")).toBeVisible();
+  await page.getByLabel("Ghi chú của bạn").fill("Phân biệt template và tài nguyên thật.");
+  await page.getByRole("button", { name: "Đánh dấu hoàn thành", exact: true }).click();
+  await page.reload();
+  await expect(page.getByRole("button", { name: "Đã hoàn thành", exact: true })).toBeVisible();
+  await page.goto("./#/settings");
+  await expect(page.getByText(`101/${publishedLessonCount} bài đã hoàn thành.`)).toBeVisible();
+  const downloadEvent = page.waitForEvent("download");
+  await page.getByRole("button", { name: "Xuất tiến độ" }).click();
+  const download = await downloadEvent;
+  page.once("dialog", (dialog) => dialog.accept());
+  await page.getByRole("button", { name: "Xóa toàn bộ tiến độ" }).click();
+  page.once("dialog", (dialog) => dialog.accept());
+  await page.getByLabel("Nhập tệp tiến độ").setInputFiles((await download.path())!);
+  await expect(page.getByRole("status")).toContainText("Đã nhập tiến độ");
+  await page.goto("./#/lesson/21-1");
+  await expect(page.getByLabel("Ghi chú của bạn")).toHaveValue("Phân biệt template và tài nguyên thật.");
+  await expect(page.getByRole("button", { name: "Đã hoàn thành", exact: true })).toBeVisible();
+  await page.goto("./#/lesson/01-1");
+  await expect(page.getByLabel("Ghi chú của bạn")).toHaveValue("Ghi chú từ lộ trình cũ");
+  await page.goto("./#/roadmap");
+  await page.getByRole("searchbox").fill("CloudFormation");
+  await expect(page.locator(".roadmap-day")).toHaveCount(1);
+  await page.getByRole("button", { name: "Mở rộng", exact: true }).click();
+  await expect(page.getByRole("link", { name: /Template và stack/ })).toBeVisible();
+  await page.goto("./#/labs");
+  await expect(page.getByRole("link", { name: /Infrastructure as Code/ })).toBeVisible();
+  expect(errors).toEqual([]);
+});
 
 test("learn, answer, complete and reload without losing progress or notes", async ({
   page,
@@ -138,6 +195,13 @@ for (const width of [375, 768, 1440]) {
     await expect(
       page.getByRole("heading", { name: "Tự kiểm tra" }),
     ).toBeVisible();
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+    await page.goto("./#/lesson/21-3");
+    await expect(page.getByRole("heading", { name: "Tự kiểm tra" })).toBeVisible();
     expect(
       await page.evaluate(
         () => document.documentElement.scrollWidth <= innerWidth,

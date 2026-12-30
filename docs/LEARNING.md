@@ -19,6 +19,7 @@ Nếu browser chặn localStorage hoặc hết dung lượng, website vẫn cho 
 - Ngày 01–04 có bài suy luận và demo local để hiểu hệ thống trước khi tạo cloud.
 - Ngày 05–12 triển khai EC2/RDS/Nginx/ALB. Ngày HTTPS có nhánh tiếp tục HTTP khi chưa có domain phù hợp.
 - Ngày 13–20 học mở rộng. Đọc điều kiện chuẩn bị của bài; nhiều lab phụ thuộc tài nguyên và dữ liệu đã tạo ở giai đoạn trước.
+- Từ ngày 21 tiếp tục các chủ đề mới, bắt đầu bằng CloudFormation. 100 bài là chặng đầu, không phải giới hạn. Xem [lộ trình tiếp nối](ROADMAP-NEXT.md); ngày dự kiến chưa có bài không được tính vào tiến độ. Bản sao tiến độ cũ vẫn dùng được khi thêm bài mới.
 - Đọc **Dọn dẹp** trước khi bắt đầu. Có bài yêu cầu giữ tài nguyên cho bước kế tiếp, nên quyết định thời điểm teardown và ghi lại danh sách tài nguyên theo đúng tên/region.
 - Kiểm tra loại tài khoản Free/Paid và giá hiện hành. Không xem nhãn micro, credits hoặc cảnh báo Budget là đảm bảo không phát sinh phí.
 - Không lưu access key, password DB, private key hoặc `.env` production vào repo hay ghi chú trên trang công khai.

@@ -17,6 +17,13 @@
 - Record each actually committed lesson in `publication-log.json` as part of its own lesson commit. Distinguish `new` from `revision`; do not record the learner as having completed the lesson.
 - Never create empty commits, cosmetic-only changes or duplicate articles solely to increase contribution counts.
 
+## Continuing the roadmap
+
+- The user confirmed on 2026-12-30 that 100 lessons was only the original roadmap's size, not a lifetime ceiling. Continue with new five-lesson days after day 20 rather than cycling through revisions by default.
+- Days 21 onward use the existing `extension` track. Inspect the publication log and the continuing roadmap in `docs/ROADMAP-NEXT.md` before selecting the next day.
+- Planned topics are not published lessons. Only add lesson content and publication records for the requested batch; keep future work explicitly labeled as planned.
+- Derive website totals and extension ranges from published metadata. Preserve existing lesson IDs and browser progress compatibility.
+
 ## Checks and delivery
 
 - Follow `docs/content-contract.md` for lesson quality and sources. Check current official documentation for details that can change.

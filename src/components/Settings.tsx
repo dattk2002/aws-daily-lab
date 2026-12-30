@@ -1,7 +1,7 @@
 import { useState } from "react";
 import type { Dispatch, SetStateAction } from "react";
 import type { Progress } from "../lib/types";
-import { answerChoices } from "../lib/content";
+import { answerChoices, lessons } from "../lib/content";
 import { emptyProgress, parseProgress } from "../lib/progress";
 import { Download, Upload } from "./Icons";
 
@@ -35,8 +35,8 @@ export function Settings({
         <div className="eyebrow">HỌC THEO NHỊP CỦA BẠN</div>
         <h1>Tiến độ thuộc về bạn.</h1>
         <p>
-          {progress.completed.length}/100 bài đã hoàn thành. Dữ liệu lưu trên
-          trình duyệt hiện tại, chưa đồng bộ giữa các thiết bị.
+          {progress.completed.length}/{lessons.length} bài đã hoàn thành. Dữ
+          liệu lưu trên trình duyệt hiện tại, chưa đồng bộ giữa các thiết bị.
         </p>
       </header>
       <div className="settings-grid">

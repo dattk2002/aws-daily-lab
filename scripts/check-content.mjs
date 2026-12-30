@@ -14,11 +14,12 @@ const sections = [
 export function validateCurriculum(
   days,
   bodies,
-  expected = { days: 20, lessonsPerDay: 5 },
+  expected = { lessonsPerDay: 5 },
 ) {
   const errors = [];
   const seen = new Set();
-  if (days.length !== expected.days)
+  if (!days.length) errors.push("Expected at least one day");
+  if (expected.days !== undefined && days.length !== expected.days)
     errors.push(`Expected ${expected.days} days, got ${days.length}`);
   for (const [index, day] of days.entries()) {
     if (

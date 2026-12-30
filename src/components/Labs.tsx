@@ -21,8 +21,8 @@ const phases = [
   {
     title: "Tự động hóa & phục hồi",
     description:
-      "Lưu trữ, kiểm tra backup, triển khai có rollback và xử lý sự cố có phương pháp.",
-    days: [13, 14, 15, 16, 17, 18, 19, 20],
+      "Lưu trữ, kiểm tra backup, triển khai có rollback và quản lý hạ tầng bằng mã.",
+    days: days.filter((day) => day.track === "extension").map((day) => day.day),
     label: "Delivery & resilience",
     icon: FlaskConical,
   },

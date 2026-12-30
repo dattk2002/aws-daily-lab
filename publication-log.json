@@ -1370,6 +1370,26 @@
           "recordedAt": "2026-12-25T12:15:20+07:00"
         }
       ]
+    },
+    {
+      "id": "batch-0021",
+      "trigger": "chạy 5 bài hôm nay",
+      "status": "in_progress",
+      "note": "New lessons beyond the original 100-lesson roadmap, explicitly requested on 2026-12-30; not learner completion records.",
+      "lessons": [
+        {
+          "id": "21-1",
+          "title": "Template và stack: đưa hạ tầng vào Git",
+          "kind": "new",
+          "contentPath": "content/day-21/1.md",
+          "artifacts": [
+            "labs/cloudformation/21-1-private-bucket.json"
+          ],
+          "summary": "Introduce template versus deployed resource boundaries with an original private S3 template; enable consecutive roadmap expansion and preserve legacy progress.",
+          "commitSubject": "docs(lesson-21-1): add CloudFormation foundations and extend roadmap",
+          "recordedAt": "2026-12-30T12:06:37+07:00"
+        }
+      ]
     }
   ]
 }

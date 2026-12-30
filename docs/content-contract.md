@@ -1,6 +1,6 @@
 # Curriculum authoring contract
 
-Write original Vietnamese learning material. Do not copy upstream code or prose. Read the approved design topic table at `docs/superpowers/specs/2026-11-17-aws-daily-lab-design.md`. Each author owns only assigned day directories.
+Write original Vietnamese learning material. Do not copy upstream code or prose. Read the original design topic table at `docs/superpowers/specs/2026-11-17-aws-daily-lab-design.md` for days 1–20 and the continuing roadmap at `docs/ROADMAP-NEXT.md` for days 21 onward. The user authorized continuing beyond the original 100 lessons on 2026-12-30. Each delegated content author owns only assigned day directories.
 
 ## Files and metadata
 
@@ -31,7 +31,7 @@ Write original Vietnamese learning material. Do not copy upstream code or prose.
 }
 ```
 
-Exactly five lessons per day, ordered IDs `DD-1` through `DD-5`; Markdown at `content/day-DD/1.md` through `5.md`. `track`: `core` days 1–12, `extension` days 13–20. `kind`: `concept`, `lab`, or `challenge`. `minutes`: integer 5–30. `services`: short nonempty list. Prerequisites use earlier lesson IDs; first lesson on day N may depend on preceding day's fifth lesson, all other lessons normally depend on the preceding lesson. Avoid unnecessary cross-day prerequisites, but explain real setup dependencies in prose. Quizzes exactly 3 or 4 distinct choices with integer zero-based `answer`.
+Exactly five lessons per day, ordered IDs `DD-1` through `DD-5`; Markdown at `content/day-DD/1.md` through `5.md`. `track`: `core` days 1–12, `extension` days 13 onward. There is no fixed 20-day/100-lesson publication ceiling; append complete days with consecutive numbers. `kind`: `concept`, `lab`, or `challenge`. `minutes`: integer 5–30. `services`: short nonempty list. Prerequisites use earlier lesson IDs; first lesson on day N may depend on preceding day's fifth lesson, all other lessons normally depend on the preceding lesson. Avoid unnecessary cross-day prerequisites, but explain real setup dependencies in prose. Quizzes exactly 3 or 4 distinct choices with integer zero-based `answer`.
 
 ## Required Markdown structure
 
@@ -57,4 +57,4 @@ RDS automated snapshots and logical pg_dump/restore are distinct: S3 snapshot ex
 
 ## Finish
 
-Validate JSON and all expected Markdown paths. Return a concise list of files, source checks and any limitation. Do not change app files, package files, design, other authors' directories or Git state; no commits/push/deployment. Authors may create `content/day-DD` only.
+Validate JSON and all expected Markdown paths. Return a concise list of files, source checks and any limitation. Delegated content-only authors must not change app files, package files, design, other authors' directories or Git state; no commits/push/deployment. Those authors may create `content/day-DD` only. The primary publication agent follows `AGENTS.md` for authorized integration, practical artifacts, per-lesson records, commits, push and deployment verification.

@@ -65,7 +65,9 @@ export function Sources() {
           Ngày 01–12 là tuyến nền tảng và triển khai chính dựa trên chủ đề của
           khóa nguồn, với phần tài khoản, bảo mật, HTTPS và kiểm tra được bổ
           sung. Ngày 13–20 mở rộng sang lưu trữ, backup, CI/CD, scaling và sự
-          cố; một số chủ đề được khóa gốc giới thiệu ở phần cuối.
+          cố; một số chủ đề được khóa gốc giới thiệu ở phần cuối. Từ ngày 21,
+          lộ trình tiếp tục với các chủ đề mới do repository tự biên soạn,
+          bắt đầu bằng Infrastructure as Code với CloudFormation.
         </p>
         <p>
           Đây là lộ trình học thực hành, không phải khóa luyện chứng chỉ hoặc

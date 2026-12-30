@@ -199,7 +199,7 @@ export function Dashboard({ progress }: { progress: Progress }) {
           <aside className="journey-panel">
             <div className="journey-title">
               <h3>Chặng đường phía trước</h3>
-              <span className="mono">20D</span>
+              <span className="mono">{days.length}D</span>
             </div>
             {[
               {
@@ -224,11 +224,11 @@ export function Dashboard({ progress }: { progress: Progress }) {
                 end: 12,
               },
               {
-                range: "13–20",
+                range: `13–${days[days.length - 1].day}`,
                 title: "Đi xa hơn",
-                desc: "S3, CI/CD, scaling & sự cố",
+                desc: "S3, CI/CD, scaling, sự cố & IaC",
                 start: 13,
-                end: 20,
+                end: days[days.length - 1].day,
               },
             ].map((stage, index) => (
               <a

@@ -75,3 +75,41 @@ test("rejects duplicate IDs and missing lesson files", () => {
   assert.ok(errors.some((e) => e.includes("duplicate")));
   assert.ok(errors.some((e) => e.includes("Markdown")));
 });
+
+function extendedCurriculum() {
+  const bodies = {};
+  const days = Array.from({ length: 21 }, (_, index) => {
+    const number = index + 1;
+    return {
+      ...day,
+      day: number,
+      track: number <= 12 ? "core" : "extension",
+      lessons: Array.from({ length: 5 }, (_, order) => {
+        const id = `${String(number).padStart(2, "0")}-${order + 1}`;
+        bodies[id] = body;
+        return { ...lesson, id };
+      }),
+    };
+  });
+  return { days, bodies };
+}
+
+test("accepts additional complete days without a fixed roadmap ceiling", () => {
+  const { days, bodies } = extendedCurriculum();
+  assert.deepEqual(validateCurriculum(days, bodies), []);
+});
+
+test("an extensible curriculum still rejects empty content and gaps", () => {
+  assert.ok(validateCurriculum([], {}).length > 0);
+  const { days, bodies } = extendedCurriculum();
+  days.splice(19, 1);
+  assert.ok(validateCurriculum(days, bodies).some((e) => e.includes("metadata")));
+});
+
+test("additional days still require five lessons and their Markdown", () => {
+  const { days, bodies } = extendedCurriculum();
+  delete bodies["21-5"];
+  assert.ok(validateCurriculum(days, bodies).includes("21-5: missing Markdown"));
+  days[20].lessons.pop();
+  assert.ok(validateCurriculum(days, bodies).some((e) => e.includes("expected 5 lessons")));
+});

@@ -1,5 +1,7 @@
 # Lab URL shortener tự viết
 
+Ngày 21 có bộ thực hành IaC riêng tại [CloudFormation](cloudformation/README.md): template bucket private và worksheet về references, change set, drift, retention. Bộ này độc lập với backend bên dưới, không cần giữ EC2/RDS từ capstone và không chạy AWS tự động.
+
 Ứng dụng nhỏ dùng HTTP gốc của Node.js và PostgreSQL, phục vụ lộ trình ngày 3–12. Thư mục này độc lập với giao diện học React ở gốc repository. Chạy các lệnh dưới đây chỉ khi đang ở đúng thư mục. Đây là demo học tập: chưa có authentication, rate limiting, chống lạm dụng link, quản trị dữ liệu hay đầy đủ production hardening. Server không tải nội dung URL đích; trình duyệt nhận redirect.
 
 ## Chạy local

@@ -10,6 +10,8 @@ Ngày 01–12 xây tuyến chính với các phần nền tảng, IAM, mạng, H
 
 Không tìm thấy license ở repository nguồn lúc kiểm tra. Vì vậy không đưa mã nguồn, startup script hoặc toàn bộ văn bản upstream vào đây và không tự gán license cho upstream. Nội dung tiếng Việt, giao diện và demo dưới `labs/` được viết riêng.
 
+Từ ngày 21, lộ trình tiếp tục theo yêu cầu mở rộng ngày 2026-12-30, bắt đầu với CloudFormation. Các chủ đề mới được biên soạn riêng dựa trên tài liệu chính thức liên quan, không gán cho khóa nguồn. Kế hoạch chưa xuất bản nằm trong [lộ trình tiếp nối](ROADMAP-NEXT.md).
+
 ## Nguồn kỹ thuật
 
 Mỗi bài có mục **Tài liệu** trỏ tới primary sources liên quan. Các nguồn chung:

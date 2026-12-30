@@ -1,8 +1,8 @@
 # AWS Daily Lab
 
-**100 bài AWS bằng tiếng Việt · 20 ngày · mỗi ngày 5 bài nhỏ.**
+**105 bài AWS bằng tiếng Việt · 21 nhóm ngày · mỗi ngày 5 bài nhỏ · tiếp tục mở rộng.**
 
-[Học trên website](https://dattk2002.github.io/aws-daily-lab/) · [100 bài chi tiết](docs/CURRICULUM.md) · [Cách học](docs/LEARNING.md) · [Mã lab](labs/README.md)
+[Học trên website](https://dattk2002.github.io/aws-daily-lab/) · [Các bài đã có](docs/CURRICULUM.md) · [Lộ trình tiếp nối](docs/ROADMAP-NEXT.md) · [Cách học](docs/LEARNING.md) · [Mã lab](labs/README.md)
 
 Đi từ request đầu tiên ở localhost đến ứng dụng Node.js/PostgreSQL trên EC2, RDS, Nginx và ALB. Sau tuyến chính, thực hành S3, backup/restore, CI/CD, Auto Scaling, Lambda và xử lý sự cố. Bài học và mã lab được viết riêng, lấy cảm hứng từ [AWS Full Course của James McArthur](https://github.com/jamezmca/aws-full-course); xem [nguồn và phạm vi biên soạn](docs/SOURCES.md).
 
@@ -13,7 +13,7 @@
 3. Đánh dấu hoàn thành khi đã tự kiểm tra, ghi lại điều cần nhớ. Trang Hôm nay tự chọn ngày đầu tiên còn bài dang dở.
 4. Xuất tiến độ định kỳ trong mục **Tiến độ**. Ghi chú và đáp án lưu trên trình duyệt hiện tại, chưa đồng bộ giữa thiết bị.
 
-Toàn bộ lộ trình có sẵn. Có thể học trước/học bù, không khóa bài theo ngày và không có tác vụ tự commit hằng ngày. Dự kiến 45–75 phút/ngày; một số lab mở rộng cần nhiều phiên và điều kiện chuẩn bị riêng.
+Các bài đã xuất bản đều có sẵn. Lộ trình ban đầu gồm 100 bài; từ ngày 21 tiếp tục bổ sung kiến thức mới theo từng đợt người dùng yêu cầu, không có giới hạn tổng cố định. [Các chặng dự kiến](docs/ROADMAP-NEXT.md) được ghi riêng, chưa phải bài đã xuất bản. Có thể học trước/học bù, không khóa bài theo ngày và không có tác vụ tự commit hằng ngày. Dự kiến 45–75 phút/ngày; một số lab mở rộng cần nhiều phiên và điều kiện chuẩn bị riêng.
 
 ## Lộ trình
 
@@ -39,6 +39,7 @@ Toàn bộ lộ trình có sẵn. Có thể học trước/học bù, không kh�
 | [18](content/day-18/1.md) | Tác vụ Lambda nhỏ và lịch có kiểm soát | Mở rộng |
 | [19](content/day-19/1.md) | Năm tình huống sự cố có bằng chứng | Mở rộng |
 | [20](content/day-20/1.md) | Capstone, bằng chứng và kết thúc tài nguyên | Mở rộng |
+| [21](content/day-21/1.md) | Infrastructure as Code với CloudFormation | Mở rộng |
 
 ## Giao diện học
 
@@ -66,7 +67,7 @@ Mở URL Vite in ra, mặc định `http://127.0.0.1:5173/aws-daily-lab/`.
 
 ```bash
 npm test                 # Logic tiến độ và validator
-npm run check:content    # 20 ngày, 100 bài, quiz, prerequisites, cấu trúc, nguồn
+npm run check:content    # Các ngày liên tiếp, 5 bài/ngày, quiz, prerequisites, cấu trúc, nguồn
 npm run typecheck
 npm run build
 npx playwright install chromium

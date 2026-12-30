@@ -1,0 +1,98 @@
+{
+  "day": 21,
+  "title": "Infrastructure as Code với CloudFormation",
+  "summary": "Đọc template, theo dấu references, review change set, phát hiện drift và quản lý tài nguyên được giữ lại.",
+  "track": "extension",
+  "lessons": [
+    {
+      "id": "21-1",
+      "title": "Template và stack: đưa hạ tầng vào Git",
+      "minutes": 15,
+      "kind": "concept",
+      "services": ["CloudFormation", "S3"],
+      "prerequisites": ["20-5"],
+      "quiz": {
+        "question": "Đọc và parse template JSON local thành công chứng minh điều gì?",
+        "options": [
+          "Bucket AWS đã được tạo và đang private",
+          "File là JSON hợp lệ; chưa chứng minh provisioning hoặc cấu hình thực tế",
+          "CloudFormation đã nhận quản lý mọi EC2/RDS có sẵn"
+        ],
+        "answer": 1,
+        "explanation": "Template là mô tả mong muốn. Cần stack operation và đọc lại resource để chứng minh trạng thái AWS; import tài nguyên cũ là quy trình riêng."
+      }
+    },
+    {
+      "id": "21-2",
+      "title": "Parameters, Ref và Outputs không chứa secret",
+      "minutes": 20,
+      "kind": "lab",
+      "services": ["CloudFormation", "S3"],
+      "prerequisites": ["21-1"],
+      "quiz": {
+        "question": "Với resource AWS::S3::Bucket trong template này, Ref và GetAtt Arn trả gì?",
+        "options": [
+          "Ref trả logical ID, GetAtt trả mật khẩu",
+          "Cả hai đều trả URL public có quyền truy cập object",
+          "Ref trả tên bucket vật lý, GetAtt Arn trả ARN bucket"
+        ],
+        "answer": 2,
+        "explanation": "Return values phụ thuộc resource type. Tên và ARN là định danh, không tự cấp IAM permission hay làm bucket public."
+      }
+    },
+    {
+      "id": "21-3",
+      "title": "Change set: đọc tác động trước khi cập nhật",
+      "minutes": 20,
+      "kind": "lab",
+      "services": ["CloudFormation", "S3"],
+      "prerequisites": ["21-2"],
+      "quiz": {
+        "question": "Đổi logical ID của bucket rồi thấy Add và Remove trong change set thì cần làm gì?",
+        "options": [
+          "Dừng để review resource mới/cũ, migration, retention và ownership",
+          "Execute ngay vì chỉ là đổi tên hiển thị",
+          "Coi dữ liệu đã được tự chuyển sang bucket mới"
+        ],
+        "answer": 0,
+        "explanation": "Logical ID là identity trong template. Add/Remove có thể tách resource cũ khỏi stack; change set không tự thực hiện migration dữ liệu."
+      }
+    },
+    {
+      "id": "21-4",
+      "title": "Drift: so sánh cấu hình mong muốn và thực tế",
+      "minutes": 15,
+      "kind": "lab",
+      "services": ["CloudFormation", "S3"],
+      "prerequisites": ["21-3"],
+      "quiz": {
+        "question": "Một resource có drift status NOT_CHECKED cho phép kết luận gì?",
+        "options": [
+          "Mọi cấu hình và dữ liệu đều đúng",
+          "Chưa có kết luận cho resource đó; cần xem hỗ trợ, quyền và bằng chứng riêng",
+          "CloudFormation đã tự sửa mọi khác biệt"
+        ],
+        "answer": 1,
+        "explanation": "Chưa được kiểm tra khác với IN_SYNC. Ngay cả IN_SYNC cũng chỉ có phạm vi thuộc tính được so sánh, không xác minh object content."
+      }
+    },
+    {
+      "id": "21-5",
+      "title": "Xóa stack, Retain và tài nguyên còn lại",
+      "minutes": 20,
+      "kind": "challenge",
+      "services": ["CloudFormation", "S3"],
+      "prerequisites": ["21-4"],
+      "quiz": {
+        "question": "Stack dùng DeletionPolicy=Retain đã được xóa thành công thì bucket thế nào?",
+        "options": [
+          "Chắc chắn bị xóa toàn bộ object và version",
+          "Chắc chắn đã được sao lưu sang bucket mới",
+          "Có thể còn ngoài quản lý stack; phải kiểm kê, chỉ định owner và xử lý riêng"
+        ],
+        "answer": 2,
+        "explanation": "Retain giữ resource khi xóa stack hoặc removal. Nó không tạo backup và không ngừng chi phí của dữ liệu còn lưu."
+      }
+    }
+  ]
+}
